@@ -12,6 +12,7 @@ Stand: 03.12.2026 · Umsetzung nach der 10-tägigen Live-Phase, gesammelt mit de
 | A4 | WEITERE und UPDATES wirklich einzeilig | `Titel – ein Satz – Schwere/Konfidenz – [Quelle](URL)` |
 | A5 | Leere Rubriken weglassen | z. B. BEOBACHTEN ohne Einträge: Rubrik entfällt statt Platzhaltersatz |
 | A6 | Kurzlage auf 2–3 Sätze | keine Aufzählung, kein Schlusssatz à la „Schwerpunkte sind …“ |
+| A7 | Schwere farbig (Wunsch Nutzer) | Kreis am Zeilenanfang je Meldung: 🔴 HOCH · 🟡 MITTEL · ⚪ NIEDRIG; Rubriken-Emojis (🔴 TOP, 🟡 WEITERE, 👁️ BEOBACHTEN, 🔄 UPDATES) verbindlich in Vorlage, gilt auch für Wochendigest |
 
 ## B. Bewertungslogik (aus den Testläufen)
 
