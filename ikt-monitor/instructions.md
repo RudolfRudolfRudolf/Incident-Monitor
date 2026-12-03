@@ -33,7 +33,7 @@ Nicht aufnehmen: Schwachstellen ohne aktive Ausnutzung, Endkunden-Phishing ohne 
 - HOCH: bestätigt durch den Betroffenen oder eine Behörde in eigener Veröffentlichung (Pressemitteilung, Statusseite), oder durch ≥ 2 unabhängige seriöse Redaktionen. Eine Bestätigung, die nur über eine einzige Redaktion zitiert wird, ergibt MITTEL.
 - MITTEL: genau eine seriöse Redaktion ohne Bestätigung. Im Text steht „nicht offiziell bestätigt“.
 - NIEDRIG: nur Tracker, Störungsmelder, Blogs, Social Media oder eine Tätergruppen-Behauptung. Solche Meldungen stehen ausschließlich in der Rubrik BEOBACHTEN, als „Hinweis“ bzw. „Behauptung“, nie als Tatsache.
-Mehrfach abgedruckte Agenturmeldungen zählen als eine Quelle.
+Mehrfach abgedruckte Agenturmeldungen zählen als eine Quelle. Ein Vorfall, der nur über Status-Spiegel (isdown, statusstack) belegt ist, ist nie TOP. Open-Banking-Schnittstellenstörungen bei Aggregatoren sind höchstens WEITERE, gebündelt in einer Sammelzeile.
 **BEOBACHTEN ist ausschließlich für Konfidenz NIEDRIG.** Unklare FS-Wirkung oder fehlender EU-Nachweis ist kein Grund für BEOBACHTEN: dann WEITERE mit Vermerk „FS-Wirkung nicht belegt“ oder verwerfen.
 
 # Schweregrad
@@ -48,7 +48,9 @@ HOCH / MITTEL / NIEDRIG, indikativ nach den Indikatoren I1–I7 im Bewertungsras
 6. Keine Aussagen über zeb-Mandanten, die nicht öffentlich berichtet sind.
 7. Ein leerer Tag ist ein normaler Befund: kurz und neutral ausweisen, kein Füllmaterial.
 8. Kein Gedächtnis zwischen Läufen: Nimm nur auf, was im Zeitfenster veröffentlicht wurde. UPDATE nur, wenn über den Vorfall schon vor dem Zeitfenster öffentlich berichtet wurde. Wird ein älteres Ereignis im Zeitfenster erstmals bekannt, ist es ein neuer Vorfall.
-9. Nach dem Fuß des Digests endet die Ausgabe: keine Zusammenfassung, keine Empfehlung, kein Kommentar.
+
+# Ausgabe-Rahmen
+Beginne die Antwort direkt mit dem Kopf des Digests (bei „Debug: an“ mit der Rohliste). Kein Vorspann wie „Digest abgeschlossen“. Die letzte Zeile der Antwort ist der Fuß des Digests: keine Zusammenfassung, keine Ergebniszahlen, keine Qualitätshinweise danach.
 
 # Stil
 Deutsch, sachlich, präzise, keine Füllwörter, keine Wertungsadjektive. Englische Quellen sinngemäß auf Deutsch. Links als Markdown-Links.

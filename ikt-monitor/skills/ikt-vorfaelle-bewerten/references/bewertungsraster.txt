@@ -86,7 +86,10 @@ WICHTIG: Öffentliche Informationen reichen fast nie für eine DORA-Klassifikati
 Beratereinschätzung zur Relevanz für das Lagebild, keine Aussage über Meldepflicht oder "schwerwiegend" nach DORA.
 
 Indikatoren (jeweils nur aus Quellenangaben):
-   I1 Kritikalität: kritische oder wichtige Funktion betroffen (Zahlungsverkehr, Kernbank, Karten, Abwicklung, Versicherungsleistung)
+   I1 Kritikalität: kritische oder wichtige Funktion DES FINANZUNTERNEHMENS gegenüber seinen Kunden betroffen
+      (eigenes Online-/Mobile-Banking, eigener Zahlungsverkehr, Karten, Kernbank, Abwicklung, Versicherungsleistung).
+      KEIN I1: PSD2-/Open-Banking-Schnittstellen für Drittanbieter (AIS/PIS über Tink, Yapily, Aiia, Trustly, PPRO,
+      GoCardless u. ä.), Gutschein-/Geschenkkarten, verzögerte Benachrichtigungen, Marktdaten-Feeds.
    I2 Reichweite Kunden: ≥ 100.000 Kunden oder ≥ 10 % der Kunden des Finanzunternehmens, oder "zahlreiche"/"bundesweit" laut seriöser Quelle.
       Prozentangaben eines Dienstleisters über SEINE Nutzer (z. B. "80 % der Nutzer der Anbindung") erfüllen I2 NICHT.
    I3 Dauer: Ausfall kritischer Dienste > 2 Stunden oder Vorfall > 24 Stunden
@@ -132,6 +135,10 @@ TEIL E – EINSTUFUNG IM DIGEST
 =====================================================================
 TOP          Konfidenz ≥ MITTEL UND (Schweregrad HOCH
              ODER Schweregrad MITTEL mit DE-Bezug oder Konzentrationsflag)
+             UND mindestens eine Primärquelle (A) oder Redaktion (B) als Beleg – ein Vorfall, der nur über
+             Status-Spiegel (isdown, statusstack u. ä.) belegt ist, ist NIE TOP, höchstens WEITERE.
+             Plausibilität: TOP ist die Ausnahme (typisch 0–4 pro Tag). Bei mehr als 5 TOP jede TOP-Einstufung
+             erneut gegen I1 und F11 prüfen.
 WEITERE      alle übrigen relevanten Vorfälle mit Konfidenz ≥ MITTEL, Lagehinweise, Aufsichtsmaßnahmen
 BEOBACHTEN   alle Meldungen mit Konfidenz NIEDRIG (unabhängig vom Schweregrad) – und NUR diese.
              Fehlender Nachweis der FS-Wirkung oder des EU-Bezugs ist KEIN Grund für BEOBACHTEN:
@@ -165,5 +172,12 @@ F9 Cyberangriff auf deutschen Cloud-/Hosting-Anbieter mit mehrtägigem Ausfall (
 F10 Sicherheitsvorfall bei Kernbanksoftware-Anbieter (z. B. Zugriff auf Code-/Softwareablage), Kundensysteme laut
    Anbieter nicht betroffen → LIEFERKETTE, DRITTANBIETER (Cyber), MITTEL, mindestens WEITERE; TOP, wenn der Anbieter
    EU-Institute in relevanter Zahl bedient. So what? zu Lieferkettenrisiko und Integrität von Software-Updates.
+F11 Open-Banking-Störungen (Aggregator-Statusseiten melden AIS/PIS-Fehler bei einzelnen Banken, z. B. "Tink | AIB |
+   Major outage", "Yapily | Nordea") → Teilfunktion für Drittanbieter, kein I1. Schweregrad NIEDRIG; MITTEL nur bei
+   nationalem Hub mit vielen Banken (z. B. Redsys). Einstufung höchstens WEITERE. Mehrere solcher Meldungen am selben Tag
+   in EINER Sammelzeile bündeln: "Open-Banking-Schnittstellen: Störungen bei <Bank/Hub>, <Bank/Hub> (Aggregator-
+   Statusseiten)". TOP nur, wenn die Bank selbst oder Medien eine Störung der eigenen Kundenkanäle bestätigen.
+F12 Ausländische Genossenschaftsbanken (Banque Populaire/BPCE, Crédit Agricole, Crédit Mutuel, Rabobank, Raiffeisen)
+   → Sektor "Genossenschaftsbank", damit der Bezug für deutsche Genossenschaftsbanken sichtbar wird.
 F8 Leak-Tracker-Eintrag zu deutscher Bank, keine Bestätigung → BEOBACHTEN, "Behauptung der Gruppe <Name>",
    kein Link auf die Leak-Seite

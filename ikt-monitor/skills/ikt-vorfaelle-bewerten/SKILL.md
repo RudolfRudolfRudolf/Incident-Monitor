@@ -30,6 +30,8 @@ Aus der Rohliste eine **bereinigte Vorfallsliste** machen: ein Eintrag pro reale
    - Steht nirgends eine Ursache ohne Zuschreibung?
    - Ist kein Eintrag mit Konfidenz NIEDRIG als TOP oder WEITERE eingestuft?
    - Steht kein Eintrag mit Konfidenz HOCH oder MITTEL unter BEOBACHTEN?
+   - Ist kein TOP nur über Status-Spiegel belegt? Sind Open-Banking-/Aggregator-Störungen nach F11 eingestuft und gebündelt?
+   - Mehr als 5 TOP? Dann jede TOP-Einstufung erneut gegen I1 und F11 prüfen.
    - Ist das Feld Zuverlässigkeit die Quelleneigenschaft (nicht die Bestätigungslage)?
    - Gibt es noch zwei Einträge zum selben Ereignis?
 
