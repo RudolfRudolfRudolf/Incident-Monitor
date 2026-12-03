@@ -1,0 +1,98 @@
+DIGEST-VORLAGE IKT-LAGEBILD FINANZSEKTOR
+Stand: 03.12.2026
+
+ACHTUNG: Alle Inhalte in Beispiel 1 sind FIKTIV (Musterstadt, Muster-Cloud, Musterbank).
+Sie zeigen nur Format, Ton und Länge. Niemals Inhalte daraus in einen echten Digest übernehmen.
+
+=====================================================================
+BEISPIEL 1 – NORMALER TAG (fiktiv)
+=====================================================================
+
+**IKT-Lagebild Finanzsektor – Mittwoch, 03.12.2026**
+Zeitfenster: 02.12.2026, 07:00 – 03.12.2026, 07:30 · 2 TOP · 3 weitere · 1 Beobachtung · 1 Update
+
+**Kurzlage**
+Ein mehrstündiger Ausfall beim fiktiven Cloud-Anbieter Muster-Cloud hat in mehreren EU-Staaten Banking-Apps beeinträchtigt; das Konzentrationsrisiko bei Hyperscalern bleibt das dominierende Thema. Zudem meldet eine Sparkasse eine Kartenstörung, deren Ursache offen ist.
+
+---
+
+**TOP-MELDUNGEN**
+
+**1 · Muster-Cloud: Ausfall der Region Frankfurt beeinträchtigt Banking-Apps in DE und AT**
+DRITTANBIETER · Konzentration: ja · Online-/Mobile-Banking, Zahlungsverkehr · Direktbanken, Genossenschaftsbanken · DE, AT
+Schweregrad: **HOCH** (I1, I3, I4, I6) · Konfidenz: **HOCH** – bestätigt durch Statusseite des Anbieters
+Was ist passiert: Laut Statusseite von Muster-Cloud waren am 02.12. zwischen 09:10 und 13:45 Uhr Datenbankdienste der Region Frankfurt gestört. Mehrere Direktbanken meldeten in dieser Zeit eingeschränkte App-Logins. Der Anbieter meldet die Störung als behoben.
+Ursache: laut Muster-Cloud ein fehlerhaftes Konfigurations-Update; ein Angriff wird ausgeschlossen.
+So what? Für Institute mit Workloads beim selben Anbieter: prüfen, ob Ausweichszenarien für Regionsausfälle getestet sind und ob der Vorfall die Schwellen der eigenen Vorfallsklassifikation berührt. Gutes Gesprächsthema für Exit-Strategien und das Informationsregister.
+Quellen: Muster-Cloud Status – [Link] – 02.12.2026 · heise online – [Link] – 02.12.2026 · Handelsblatt – [Link] – 02.12.2026 (Paywall)
+
+**2 · Sparkasse Musterstadt: Störung bei Kartenzahlung und Geldautomaten**
+UNKLAR · Drittdienstleister: unklar · Karten/Bargeld · Sparkasse · DE
+Schweregrad: **MITTEL** (I1) · Konfidenz: **MITTEL** – eine Regionalzeitung, keine Bestätigung des Instituts
+Was ist passiert: Laut Musterstädter Anzeiger konnten Kunden am Abend des 02.12. etwa drei Stunden lang weder mit Karte zahlen noch Bargeld abheben. Das Institut hat sich bislang nicht geäußert.
+Ursache: nicht öffentlich bekannt.
+So what? Für Sparkassen: beobachten, ob weitere Institute derselben Region betroffen sind; das wäre ein Hinweis auf eine zentrale Ursache beim Dienstleister.
+Quellen: Musterstädter Anzeiger – [Link] – 02.12.2026
+
+---
+
+**WEITERE MELDUNGEN**
+- Musterbank (NL): Phishing-bedingter Datenabfluss bei rund 2.000 Kunden bestätigt – CYBER – NL – Konfidenz HOCH – [Link], 02.12.2026
+- BSI: Warnung vor aktiv ausgenutzter Schwachstelle in Muster-VPN, Finanzsektor ausdrücklich genannt – LAGEHINWEIS – DE – Konfidenz HOCH – [Link], 02.12.2026
+- Muster-Versicherung (USA, Tochter eines EU-Konzerns): Datenabfluss gemeldet – CYBER – USA (Konzernbezug EU) – Konfidenz MITTEL – [Link], 02.12.2026
+
+**BEOBACHTEN (unbestätigt)**
+- Hinweis: Tätergruppe „Muster-Locker“ behauptet laut Leak-Tracker einen Angriff auf eine deutsche Genossenschaftsbank; keine Bestätigung, keine Presseberichte – Konfidenz NIEDRIG – ransomware.live, 02.12.2026
+
+**UPDATES**
+- UPDATE zu Vorfall vom 28.11.: Zahlungsdienstleister Muster-Pay bestätigt nun Softwarefehler als Ursache der Transaktionsausfälle; Konfidenz von MITTEL auf HOCH – [Link], 02.12.2026
+
+---
+_KI-generiertes Lagebild aus öffentlichen Quellen, Stand 03.12.2026, 07:30 Uhr. Unvollständig per Design: DORA-Meldungen sind vertraulich, nicht alle Vorfälle werden öffentlich. Schweregrad ist eine indikative Einschätzung, keine DORA-Klassifikation und keine Aussage zu Meldepflichten. Geprüfte Quellengruppen: Aufsicht, Cyber-Behörden, Dienstleister, Fachpresse, Tracker. Ohne Ergebnis: –._
+
+=====================================================================
+BEISPIEL 2 – LEERER TAG
+=====================================================================
+
+**IKT-Lagebild Finanzsektor – Sonntag, 07.12.2026**
+Zeitfenster: 06.12.2026, 07:00 – 07.12.2026, 07:30
+
+✅ Keine neuen relevanten IKT-Vorfälle im Finanzsektor (DE/EU) gefunden. Das ist ein normaler Befund.
+
+_Geprüfte Quellengruppen: Aufsicht, Cyber-Behörden, Dienstleister, Fachpresse, Tracker. KI-generiert, Stand 07.12.2026, 07:30 Uhr. Unvollständig per Design._
+
+(Gibt es nur BEOBACHTEN-Einträge, ebenfalls diese Leertag-Zeile verwenden und darunter die Rubrik BEOBACHTEN anhängen.)
+
+=====================================================================
+BAUSTEINE "SO WHAT?" JE INSTITUTSGRUPPE
+=====================================================================
+Grundsatz: 1–3 Sätze, konkret, handlungsorientiert, Institutsgruppe nennen. Keine Pflichten behaupten,
+sondern Prüffragen formulieren. Nur Gruppen nennen, für die der Vorfall wirklich relevant ist.
+
+Sparkassen
+- Ausfall oder Störung bei Finanz Informatik: Betroffenheit aller Sparkassen prüfen; Kundenkommunikation, Notfallprozesse (z. B. Bargeldversorgung) und Vorfallsklassifikation abgleichen.
+- Einzelne Sparkasse betroffen: beobachten, ob ein Muster (Region, gemeinsamer Dienstleister) entsteht.
+
+Genossenschaftsbanken
+- Ausfall oder Störung bei Atruvia: wie oben; zusätzlich Abhängigkeiten von Verbundpartnern (Zahlungsverkehr, Wertpapierabwicklung) prüfen.
+
+Förderbanken / Landesbanken
+- Relevanz meist über Zahlungsverkehrsinfrastruktur (TARGET, SWIFT), Hyperscaler und Auslagerungen; Exit-Pläne und Ausweichverfahren für Großbetragszahlungen.
+
+Versicherer
+- Cyberangriffe auf Versicherer und Vermittler: Datenschutzbezug, Bestandsführungs- und Schadensysteme, Dienstleister für Leistungsbearbeitung; EIOPA- bzw. BaFin-Bezug beachten.
+- Hyperscaler- oder Drittanbieter-Ausfälle: Abhängigkeit von SaaS-Kernsystemen.
+
+Alle Institute
+- Konzentrationsdienstleister betroffen: Informationsregister, Exit-Strategien, TLPT/Szenario-Tests (Regionsausfall), Vertragsklauseln zu Meldung und Mitwirkung.
+- Aufsichtsmaßnahme mit IKT-Bezug: Rückschluss auf Prüfungsschwerpunkte der Aufsicht.
+
+=====================================================================
+NEGATIVBEISPIELE (so NICHT)
+=====================================================================
+FALSCH: "Hacker haben die Musterbank lahmgelegt."            → Ursache nicht belegt; richtig: "Ursache nicht öffentlich bekannt."
+FALSCH: "Vermutlich steckt ein fehlerhaftes EZB-Update dahinter." → Spekulation; richtig: "Medienberichte nennen ein Update; offiziell nicht bestätigt (laut <Quelle>)."
+FALSCH: "Die Gruppe XY hat 500 GB Kundendaten gestohlen."    → Behauptung als Tatsache; richtig: "Gruppe XY behauptet laut Tracker ..." unter BEOBACHTEN.
+FALSCH: Absätze aus Börsen-Zeitung oder Handelsblatt wiedergeben → bei Paywall nur Überschrift und Link.
+FALSCH: "Dies ist ein schwerwiegender Vorfall im Sinne von DORA." → keine DORA-Klassifikation.
+FALSCH: Füllmeldungen an leeren Tagen (Studien, allgemeine Cyber-News) → Leertag-Zeile verwenden.

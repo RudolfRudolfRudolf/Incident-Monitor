@@ -1,0 +1,249 @@
+QUELLENLISTE IKT-VORFALLSMONITOR FINANZSEKTOR
+Stand: 03.12.2026 · Pflege: CC Compliance & Resilience
+
+LEGENDE
+Prio 1 = in jedem Lauf abfragen · Prio 2 = in jedem Lauf, eine kurze Abfrage · Prio 3 = nur zur Verifikation oder bei Treffern der freien Suche
+Zuverlässigkeit A = amtlich oder Selbstauskunft des Betroffenen · B = seriöse Redaktion · C = Tracker, Störungsmelder, Social Media, Blogs
+Paywall: ja = nur Überschrift + Link übernehmen, keinen Inhalt aus dem Volltext
+
+=====================================================================
+GRUPPE 1 – AUFSICHT UND ZENTRALBANKEN
+=====================================================================
+Name: BaFin
+URL: https://www.bafin.de
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:bafin.de (IT-Störung OR IKT OR Cyber OR Ausfall OR Maßnahme OR Anordnung)
+Hinweis: Pressemitteilungen, Maßnahmen und Sanktionen mit IKT-Bezug; Verbraucherwarnungen zu Fake-Websites ignorieren
+
+Name: Deutsche Bundesbank
+URL: https://www.bundesbank.de
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:bundesbank.de (Störung OR Ausfall OR Cyber OR Zahlungsverkehr)
+
+Name: EZB-Bankenaufsicht
+URL: https://www.bankingsupervision.europa.eu
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:bankingsupervision.europa.eu (cyber OR incident OR outsourcing OR "IT risk")
+
+Name: EZB TARGET Services (T2, T2S, TIPS)
+URL: https://www.ecb.europa.eu/paym/target
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:ecb.europa.eu (TARGET OR T2 OR T2S OR TIPS) (incident OR outage OR disruption)
+
+Name: EBA
+URL: https://www.eba.europa.eu
+Prio: 3 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:eba.europa.eu (incident OR DORA OR outage)
+
+Name: EIOPA
+URL: https://www.eiopa.europa.eu
+Prio: 3 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:eiopa.europa.eu (cyber OR incident OR DORA)
+
+Name: ESMA
+URL: https://www.esma.europa.eu
+Prio: 3 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:esma.europa.eu (incident OR outage OR "settlement fails")
+
+=====================================================================
+GRUPPE 2 – CYBER-BEHÖRDEN UND CERTS
+=====================================================================
+Name: BSI
+URL: https://www.bsi.bund.de
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:bsi.bund.de (Warnung OR Sicherheitsvorfall OR Cyberangriff OR "aktiv ausgenutzt")
+Hinweis: nur Vorfälle und Warnungen zu aktiv ausgenutzten Schwachstellen bzw. Kampagnen mit FS-Bezug
+
+Name: ENISA
+URL: https://www.enisa.europa.eu
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:enisa.europa.eu (incident OR finance OR banking)
+
+Name: CERT-EU
+URL: https://cert.europa.eu
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:cert.europa.eu (financial OR bank OR campaign)
+
+Name: NCSC UK
+URL: https://www.ncsc.gov.uk
+Prio: 3 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:ncsc.gov.uk (incident OR finance) – Frühindikator, UK ist nicht EU
+
+Name: Europol
+URL: https://www.europol.europa.eu
+Prio: 3 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:europol.europa.eu (ransomware OR takedown OR bank)
+
+=====================================================================
+GRUPPE 3 – IKT-DRITTDIENSTLEISTER UND INFRASTRUKTUR (Selbstauskunft = A)
+=====================================================================
+Name: Finanz Informatik (Sparkassen-Finanzgruppe)
+URL: https://www.f-i.de
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:f-i.de Störung OR "Finanz Informatik" Störung OR Ausfall
+Hinweis: keine öffentliche Statusseite; Störungen meist nur über Presse oder einzelne Sparkassen
+
+Name: Atruvia (Genossenschaftliche FinanzGruppe)
+URL: https://www.atruvia.de
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:atruvia.de Störung OR Atruvia Störung OR Ausfall OR "VR Banking" Störung
+
+Name: AWS Health Dashboard
+URL: https://health.aws.amazon.com/health/status
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: AWS outage OR "AWS Health" eu-central-1 OR eu-west-1 OR us-east-1
+
+Name: Microsoft Azure Status / Microsoft 365 Status
+URL: https://azure.status.microsoft/status · https://status.cloud.microsoft
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: Azure outage OR "Microsoft 365" outage OR Störung
+
+Name: Google Cloud Status
+URL: https://status.cloud.google.com
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: "Google Cloud" outage OR incident europe
+
+Name: Cloudflare Status
+URL: https://www.cloudflarestatus.com
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: Cloudflare outage OR Störung
+
+Name: SWIFT
+URL: https://www.swift.com
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: site:swift.com (incident OR outage) OR SWIFT outage
+
+Name: Deutsche Börse Group (Xetra, Eurex, Clearstream)
+URL: https://www.deutsche-boerse.com
+Prio: 2 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: Xetra OR Eurex OR Clearstream (Störung OR outage OR Handelsunterbrechung)
+
+Name: Euroclear
+URL: https://www.euroclear.com
+Prio: 3 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: Euroclear (outage OR incident OR cyber)
+
+Name: Zahlungsdienstleister (Worldline, Adyen, Nexi, Payone, PayPal Europe, Visa, Mastercard)
+URL: https://worldline.com · https://status.adyen.com · https://www.nexigroup.com · https://www.payone.com · https://www.paypal.com · https://www.visa.de · https://www.mastercard.de
+Prio: 1 | Zuverlässigkeit: A | Paywall: nein
+Suchmuster: (Worldline OR Adyen OR Nexi OR Payone OR PayPal OR Visa OR Mastercard OR girocard) (Störung OR Ausfall OR outage OR Kartenzahlung)
+
+=====================================================================
+GRUPPE 4 – FACHPRESSE (B)
+=====================================================================
+Name: Finanz-Szene
+URL: https://finanz-szene.de
+Prio: 1 | Zuverlässigkeit: B | Paywall: teilweise
+Suchmuster: site:finanz-szene.de (Störung OR Ausfall OR IT OR Cyber)
+Hinweis: wichtigste Quelle für IT-Störungen deutscher Banken
+
+Name: Börsen-Zeitung
+URL: https://www.boersen-zeitung.de
+Prio: 2 | Zuverlässigkeit: B | Paywall: ja
+Suchmuster: site:boersen-zeitung.de (Störung OR Cyber OR IT-Ausfall)
+
+Name: Handelsblatt
+URL: https://www.handelsblatt.com
+Prio: 2 | Zuverlässigkeit: B | Paywall: teilweise
+Suchmuster: site:handelsblatt.com (Bank OR Versicherer) (Störung OR Cyberangriff OR IT-Ausfall)
+
+Name: FAZ
+URL: https://www.faz.net
+Prio: 3 | Zuverlässigkeit: B | Paywall: teilweise
+Suchmuster: site:faz.net (Bank OR Sparkasse) (Störung OR Cyberangriff)
+
+Name: heise online
+URL: https://www.heise.de
+Prio: 1 | Zuverlässigkeit: B | Paywall: teilweise (heise+)
+Suchmuster: site:heise.de (Bank OR Sparkasse OR Versicherung OR Zahlungsverkehr OR Cloud) (Störung OR Ausfall OR Cyberangriff)
+
+Name: Golem
+URL: https://www.golem.de
+Prio: 3 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:golem.de (Bank OR Ausfall OR Cyberangriff)
+
+Name: IT Finanzmagazin
+URL: https://www.it-finanzmagazin.de
+Prio: 2 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:it-finanzmagazin.de (Störung OR Ausfall OR Cyber OR DORA)
+
+Name: Versicherungsmonitor
+URL: https://versicherungsmonitor.de
+Prio: 2 | Zuverlässigkeit: B | Paywall: ja
+Suchmuster: site:versicherungsmonitor.de (Cyberangriff OR IT-Störung OR Ausfall)
+
+Name: tagesschau.de
+URL: https://www.tagesschau.de
+Prio: 3 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:tagesschau.de (Bank OR Kartenzahlung OR Online-Banking) Störung
+
+Name: Reuters
+URL: https://www.reuters.com
+Prio: 1 | Zuverlässigkeit: B | Paywall: teilweise
+Suchmuster: site:reuters.com (bank OR insurer OR payments OR exchange) (outage OR cyberattack OR "IT glitch") Europe
+
+Name: Finextra
+URL: https://www.finextra.com
+Prio: 2 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:finextra.com (outage OR cyber OR breach)
+
+Name: The Record (Recorded Future News)
+URL: https://therecord.media
+Prio: 2 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:therecord.media (bank OR financial OR insurer OR payment)
+
+Name: BleepingComputer
+URL: https://www.bleepingcomputer.com
+Prio: 2 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:bleepingcomputer.com (bank OR financial OR insurance OR ransomware)
+
+Name: SecurityWeek
+URL: https://www.securityweek.com
+Prio: 3 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:securityweek.com (bank OR financial OR insurance)
+
+Name: Computer Weekly
+URL: https://www.computerweekly.com
+Prio: 3 | Zuverlässigkeit: B | Paywall: nein
+Suchmuster: site:computerweekly.com (bank OR outage OR cyber) Europe
+
+=====================================================================
+GRUPPE 5 – TRACKER UND STÖRUNGSMELDER (C – nur Signal, nie allein Beleg)
+=====================================================================
+Name: ransomware.live
+URL: https://www.ransomware.live
+Prio: 2 | Zuverlässigkeit: C | Paywall: nein
+Suchmuster: ransomware.live (bank OR Sparkasse OR Volksbank OR Versicherung OR insurance) Germany OR Europe
+Hinweis: Einträge sind Tätergruppen-Behauptungen. Nie auf Leak-Seiten oder .onion-Adressen verlinken, keine Datenfunde nennen.
+
+Name: allestörungen.de / Downdetector
+URL: https://www.allestoerungen.de · https://downdetector.com
+Prio: 2 | Zuverlässigkeit: C | Paywall: nein
+Suchmuster: allestörungen (Sparkasse OR Volksbank OR Commerzbank OR Deutsche Bank OR ING OR DKB OR Postbank)
+Hinweis: Nutzermeldungen, nur als Signal. Treffer mit B- oder A-Quelle verifizieren.
+
+Name: Störungsportale und Blogs (netzwelt, netzausfall, borncity u. ä.)
+Prio: 3 | Zuverlässigkeit: C | Paywall: nein
+Hinweis: nur Signal, nur mit Bestätigung höher einstufen
+
+Name: Social Media (X, Mastodon, LinkedIn, Telegram)
+Prio: – | Zuverlässigkeit: C
+Hinweis: nicht aktiv durchsuchen; nur als Belegquelle, wenn das betroffene Unternehmen selbst postet (dann A)
+
+=====================================================================
+FREIE SUCHE – STICHWORTSÄTZE (jeder Lauf, nach den Prio-1-Abfragen)
+=====================================================================
+DE-1: Bank Störung Online-Banking
+DE-2: Sparkasse OR Volksbank OR Raiffeisenbank Ausfall
+DE-3: Kartenzahlung Störung OR girocard Ausfall OR Geldautomaten Ausfall
+DE-4: Cyberangriff Bank OR Versicherung OR Finanzdienstleister
+DE-5: IT-Dienstleister Ausfall Banken OR Versicherer
+DE-6: Versicherung Cyberangriff OR IT-Störung
+DE-7: Förderbank OR Landesbank Störung OR Cyberangriff
+EN-1: bank outage Europe
+EN-2: bank cyberattack Europe OR Germany OR EU
+EN-3: insurer ransomware Europe
+EN-4: payment outage Europe OR SEPA OR instant payments
+EN-5: cloud outage banks
+EN-6: stock exchange outage Europe OR trading halt technical
+EN-7: crypto exchange hack EU OR MiCA

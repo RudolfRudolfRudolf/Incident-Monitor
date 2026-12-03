@@ -1,0 +1,148 @@
+BEWERTUNGSRASTER IKT-VORFALLSMONITOR FINANZSEKTOR
+Stand: 03.12.2026 · Pflege: CC Compliance & Resilience
+Teil A Relevanz · Teil B Taxonomie · Teil C Schweregrad · Teil D Konfidenz · Teil E Einstufung · Teil F Grenzfälle
+
+=====================================================================
+TEIL A – RELEVANZ (Filter)
+=====================================================================
+Eine Meldung ist relevant, wenn ALLE drei Bedingungen erfüllt sind:
+
+A1 IKT-Bezug: Störung, Ausfall, Leistungsverschlechterung, Datenabfluss oder Cyberangriff auf IKT-Systeme bzw. -Dienste.
+   Auch erfasst: physische Ursachen (Strom, Brand, Naturereignis), wenn sie IKT-Dienste ausfallen lassen.
+
+A2 Finanzsektor-Bezug, mindestens einer:
+   - betroffen ist ein Finanzunternehmen im Sinne von DORA Art. 2: Kreditinstitut, Zahlungs- oder E-Geld-Institut,
+     Wertpapierfirma, Versicherer oder Rückversicherer, Versicherungsvermittler, Kapitalverwaltungsgesellschaft,
+     Zentralverwahrer, zentrale Gegenpartei, Handelsplatz, Krypto-Dienstleister (CASP), Förderbank
+   - betroffen ist eine Finanzmarktinfrastruktur (TARGET-Dienste, SWIFT, Kartensysteme, Börsen, Clearing)
+   - betroffen ist ein IKT-Drittdienstleister, der Finanzunternehmen in relevantem Umfang bedient
+     (Kernbankanbieter wie Finanz Informatik oder Atruvia, Hyperscaler, CDN/DNS-Anbieter wie Cloudflare,
+     Zahlungsdienstleister, Rechenzentrums- und Netzbetreiber), UND die Quelle nennt Auswirkungen auf Finanzdienste
+     ODER es handelt sich um einen großflächigen Ausfall eines Konzentrationsdienstleisters
+     (dann aufnehmen, Konzentrationsflag setzen, FS-Wirkung als "nicht belegt" kennzeichnen)
+   - behördliche Warnung zu einer aktiv ausgenutzten Schwachstelle oder Kampagne, die ausdrücklich den Finanzsektor
+     adressiert (Kategorie Lagehinweis)
+   - Aufsichtsmaßnahme oder Sanktion, die mit IKT-Mängeln oder einem IKT-Vorfall begründet wird
+
+A3 EU/DE-Bezug, mindestens einer:
+   - Vorfall in DE oder einem EU/EWR-Staat
+   - betroffen sind Kunden, Niederlassungen oder Tochtergesellschaften in der EU
+   - betroffen ist ein Dienstleister, der nachweislich EU-Finanzunternehmen bedient
+   - Schweiz und UK: aufnehmen, wenn die Wirkung auf EU-Institute oder den EU-Markt plausibel belegt ist;
+     sonst nur als WEITERE mit Kennzeichnung "außerhalb EU"
+
+AUSSCHLUSS (auch wenn Stichworte passen):
+   - reine Schwachstellenmeldungen ohne aktive Ausnutzung oder ohne FS-Bezug
+   - Phishing- oder Betrugswarnungen an Endkunden ohne Störung beim Institut (Ausnahme: neue, großflächige Kampagne,
+     vor der eine Behörde ausdrücklich warnt → Lagehinweis)
+   - Betrug, Geldwäsche oder Marktmanipulation ohne IKT-Vorfall
+   - Vorfälle außerhalb des Finanzsektors ohne belegte Wirkung auf Finanzdienste (Handel, Industrie, Verwaltung)
+   - US-, APAC- oder sonstige Vorfälle außerhalb der EU ohne EU-Bezug nach A3
+   - geplante, angekündigte Wartungsarbeiten
+   - Produktankündigungen, Studien, Umfragen, allgemeine Marktberichte
+   - Meldungen älter als das Zeitfenster ohne neue wesentliche Information
+
+=====================================================================
+TEIL B – TAXONOMIE (Klassifikation)
+=====================================================================
+B1 Kategorie (genau eine)
+   CYBER        böswillige Handlung: Ransomware, DDoS, unbefugter Zugriff, Datendiebstahl, Malware, Insider mit Absicht
+   OPERATIV     interne nicht-böswillige Ursache: Hardware- oder Softwarefehler, fehlerhafte Änderung oder Release,
+                Kapazitätsproblem, menschlicher Fehler
+   DRITTANBIETER Ursache liegt bei einem IKT-Drittdienstleister (unabhängig davon, ob böswillig)
+   EXTERN       physische oder externe Ursache: Stromausfall, Brand, Unwetter, Netzbetreiber-Ausfall
+   UNKLAR       Ursache öffentlich nicht bekannt (Standard, solange keine Quelle die Ursache nennt)
+   LAGEHINWEIS  behördliche Warnung oder Kampagne ohne konkreten Einzelvorfall
+   AUFSICHT     Aufsichtsmaßnahme oder Sanktion mit IKT-Bezug
+   Regel: Kategorie nur aus Quellenangaben ableiten. Ohne Ursachenangabe immer UNKLAR.
+   Bei Drittanbieter-Ursache mit Cyberangriff: DRITTANBIETER + Zusatz "(Cyber)".
+
+B2 Drittdienstleister beteiligt: ja | nein | unklar
+   Konzentrationsflag: ja, wenn der Dienstleister viele Finanzunternehmen gleichzeitig bedient
+   (Hyperscaler, Kernbankanbieter, Zahlungsinfrastruktur, Kartensysteme, CDN/DNS, Marktinfrastruktur)
+
+B3 Betroffene Funktion (eine oder mehrere)
+   Zahlungsverkehr (inkl. SEPA, Instant Payments, Gehaltszahlungen) · Online-/Mobile-Banking ·
+   Karten/Bargeld (Kartenzahlung, Geldautomaten) · Kernbank/Kontoführung · Handel/Abwicklung/Verwahrung ·
+   Versicherungsbetrieb (Schaden, Vertrag, Leistung) · Kundendaten/Vertraulichkeit · Kundenkommunikation (Callcenter, Website) ·
+   Interne Systeme
+
+B4 Sektor
+   Sparkasse · Genossenschaftsbank · Landesbank/Förderbank · Privatbank/Großbank · Direktbank/Neobank ·
+   Versicherer · Zahlungs-/E-Geld-Institut · Finanzmarktinfrastruktur · Wertpapierfirma/KVG · Krypto/CASP ·
+   IKT-Drittdienstleister
+
+B5 Land/Region: ISO-Ländername; bei Mehrländervorfall alle bekannten nennen, sonst "mehrere EU-Staaten"
+
+=====================================================================
+TEIL C – SCHWEREGRAD (indikativ, angelehnt an DORA-Klassifikationskriterien, Delegierte VO (EU) 2024/1772)
+=====================================================================
+WICHTIG: Öffentliche Informationen reichen fast nie für eine DORA-Klassifikation. Die Stufe ist eine
+Beratereinschätzung zur Relevanz für das Lagebild, keine Aussage über Meldepflicht oder "schwerwiegend" nach DORA.
+
+Indikatoren (jeweils nur aus Quellenangaben):
+   I1 Kritikalität: kritische oder wichtige Funktion betroffen (Zahlungsverkehr, Kernbank, Karten, Abwicklung, Versicherungsleistung)
+   I2 Reichweite Kunden: ≥ 100.000 Kunden oder ≥ 10 % der Kunden, oder "zahlreiche"/"bundesweit" laut seriöser Quelle
+   I3 Dauer: Ausfall kritischer Dienste > 2 Stunden oder Vorfall > 24 Stunden
+   I4 Geografie: ≥ 2 EU-Staaten betroffen
+   I5 Daten: bestätigter Abfluss oder Verlust von Kunden- oder vertraulichen Daten; Integrität betroffen
+   I6 Systemik: Finanzmarktinfrastruktur, Kernbankdienstleister oder Konzentrationsdienstleister mit Wirkung auf mehrere Institute
+   I7 Wirtschaftlich/Reputation: öffentlich berichtete Schäden, Aufsichtsreaktion, breite Medienberichterstattung
+
+HOCH    I1 erfüllt UND mindestens einer von I2, I3, I4, I5, I6
+        oder: erfolgreicher Cyberangriff mit bestätigtem unbefugtem Zugriff auf Systeme eines EU-Finanzunternehmens
+        oder: Ausfall einer Finanzmarktinfrastruktur
+MITTEL  Finanzdienst beeinträchtigt, aber begrenzte Reichweite oder Dauer
+        oder: Datenabfluss ohne Bestätigung sensibler Daten
+        oder: großflächiger Ausfall eines Konzentrationsdienstleisters ohne belegte FS-Wirkung
+        oder: Aufsichtsmaßnahme mit IKT-Bezug; Lagehinweis einer Behörde mit FS-Fokus
+NIEDRIG einzelnes Institut, Teilfunktion, kurz (< 2 Stunden), lokal; kein Datenabfluss
+Datenlage dünn: im Zweifel die niedrigere Stufe wählen und "Datenlage dünn" vermerken.
+
+=====================================================================
+TEIL D – KONFIDENZ
+=====================================================================
+HOCH    Bestätigung durch den Betroffenen selbst (Pressemitteilung, Statusseite, offizieller Social-Media-Account)
+        oder durch eine Behörde/Aufsicht
+        oder ≥ 2 voneinander unabhängige B-Quellen mit eigener Recherche (nicht dieselbe Agenturmeldung)
+MITTEL  genau eine B-Quelle ohne Bestätigung
+        oder A-Quelle, aber Bezug zum Finanzsektor bzw. zum konkreten Institut ist unklar
+NIEDRIG nur C-Quellen (Tracker, Störungsmelder, Blogs, Social Media)
+        oder Behauptung einer Tätergruppe
+        oder Quellen widersprechen sich in Kernpunkten
+
+Regeln:
+   - Mehrere Artikel, die erkennbar auf dieselbe Agentur oder Primärquelle zurückgehen, zählen als EINE Quelle.
+   - Eine Ursachenangabe kann eine eigene, niedrigere Konfidenz haben als der Vorfall selbst
+     (z. B. Vorfall hoch, Ursache "laut Medienbericht, unbestätigt").
+   - Dementi des Betroffenen: Konfidenz auf NIEDRIG, Dementi im Text nennen.
+
+=====================================================================
+TEIL E – EINSTUFUNG IM DIGEST
+=====================================================================
+TOP          Konfidenz ≥ MITTEL UND (Schweregrad HOCH
+             ODER Schweregrad MITTEL mit DE-Bezug oder Konzentrationsflag)
+WEITERE      alle übrigen relevanten Vorfälle mit Konfidenz ≥ MITTEL, Lagehinweise, Aufsichtsmaßnahmen
+BEOBACHTEN   alle Meldungen mit Konfidenz NIEDRIG (unabhängig vom Schweregrad)
+UPDATE       Ereignis vor dem Zeitfenster, aber neue wesentliche Information im Zeitfenster
+             (Ursache bestätigt, Ausweitung, Behebung, Aufsichtsreaktion, Konfidenzänderung).
+             Ein UPDATE kann zusätzlich TOP sein, wenn es die TOP-Kriterien erfüllt.
+
+=====================================================================
+TEIL F – GRENZFÄLLE (Referenz)
+=====================================================================
+F1 Hyperscaler-Ausfall mit Banking-Apps betroffen (z. B. AWS us-east-1, 20.10.2025; UK-Banken betroffen)
+   → DRITTANBIETER, Konzentrationsflag ja, Funktion Online-/Mobile-Banking; UK-Banken = außerhalb EU, aber
+   EU-Wirkung über denselben Dienstleister plausibel → TOP, wenn EU-Kunden/Dienste betroffen, sonst WEITERE
+F2 Ausfall einer Marktinfrastruktur (z. B. TARGET T2/T2S, 27.02.2025, laut EZB Hardwaredefekt, kein Angriff)
+   → OPERATIV, HOCH, Konfidenz HOCH, Ursache nur mit Zuschreibung "laut EZB"
+F3 Mehrere deutsche Banken gleichzeitig gestört, Ursache unklar, Medien spekulieren über Dienstleister oder Update
+   → UNKLAR, Spekulation NICHT übernehmen; nur "Ursache nicht offiziell bestätigt; Medienberichte nennen ..."
+   mit Zuschreibung, wenn eine B-Quelle es berichtet
+F4 Stromausfall mit Wirkung auf Kartenzahlung und Geldautomaten (z. B. Iberische Halbinsel, 28.04.2025)
+   → EXTERN, nicht CYBER
+F5 Krypto-Börse außerhalb der EU gehackt → nur aufnehmen bei EU-Lizenz/EU-Kunden in relevantem Umfang
+F6 US-Tochter eines EU-Versicherers mit Datenabfluss → WEITERE mit Konzernbezug
+F7 Einzelhändler mit eigener Bank-Tochter von Ransomware getroffen → nur bei belegter Wirkung auf die Bank-Tochter
+F8 Leak-Tracker-Eintrag zu deutscher Bank, keine Bestätigung → BEOBACHTEN, "Behauptung der Gruppe <Name>",
+   kein Link auf die Leak-Seite

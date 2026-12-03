@@ -1,0 +1,58 @@
+---
+name: ikt-vorfaelle-bewerten
+description: Schritt 2 des IKT-Lagebilds Finanzsektor. Nimmt die Rohliste aus ikt-quellen-abrufen, filtert nach Relevanz, führt Duplikate zusammen, klassifiziert in DORA-Logik (Cyber/Operativ/Drittdienstleister/Extern, Funktion, Sektor, Land) und bewertet Schweregrad und Konfidenz (hoch/mittel/niedrig). Verwenden, nachdem Meldungen zu IKT-Vorfällen im Finanzsektor gesammelt wurden.
+---
+
+# Skill: Vorfälle aufbereiten und bewerten (Schritt 2 von 3)
+
+## Ziel
+Aus der Rohliste eine **bereinigte Vorfallsliste** machen: ein Eintrag pro realem Ereignis, einheitlich klassifiziert, mit Schweregrad, Konfidenz und Einstufung (TOP / WEITERE / BEOBACHTEN / UPDATE).
+
+## Eingaben
+- Rohliste aus Schritt 1 (Blöcke `FUND`)
+- Raster: `references/bewertungsraster.txt` (Teile A–F). Bei jedem Zweifel dort nachschlagen.
+
+## Vorgehen (Reihenfolge einhalten)
+
+1. **Relevanz filtern** nach Teil A. Jeder Fund braucht IKT-Bezug, Finanzsektor-Bezug und EU/DE-Bezug. Ausschlussliste beachten. Verworfene Funde werden nur gezählt („verworfen: n“), nicht aufgelistet; im Debug-Modus mit Kurzgrund.
+2. **Duplikate zusammenführen.** Funde gehören zum selben Vorfall, wenn betroffene Entität (oder derselbe Dienstleister), Zeitraum (± 1 Tag) und Störungsbild übereinstimmen.
+   - Ein Eintrag, alle Quellen gelistet, sortiert A vor B vor C, innerhalb gleicher Stufe die früheste zuerst.
+   - Viele Institute, eine gemeinsame Ursache (z. B. Ausfall eines Kernbankdienstleisters oder Hyperscalers): **ein** Vorfall mit dem Dienstleister im Titel und der Liste der betroffenen Institute.
+   - Widersprechen sich Quellen, beide Angaben mit Zuschreibung nennen und die Konfidenz senken (Teil D).
+3. **UPDATE erkennen.** Liegt das Ereignisdatum vor dem Zeitfenster und enthält der Fund neue wesentliche Information, Einstufung UPDATE, mit Ereignisdatum im Titel („UPDATE zu Vorfall vom TT.MM.“).
+4. **Klassifizieren** nach Teil B: Kategorie, Drittdienstleister + Konzentrationsflag, Funktion(en), Sektor, Land.
+   - Kategorie **nur** aus Quellenangaben. Nennt keine Quelle eine Ursache, lautet die Kategorie UNKLAR.
+5. **Schweregrad** nach Teil C mit den Indikatoren I1–I7. Erfüllte Indikatoren als Begründung notieren (z. B. „I1, I3, I6“). Bei dünner Datenlage die niedrigere Stufe wählen.
+6. **Konfidenz** nach Teil D. Agenturmeldungen, die mehrfach abgedruckt wurden, zählen als eine Quelle. Begründung in einem Halbsatz („bestätigt durch Unternehmen“, „nur Störungsmelder“).
+7. **Einstufen** nach Teil E.
+8. **Plausibilitätsprüfung** vor der Übergabe:
+   - Hat jeder Eintrag mindestens eine URL und ein Veröffentlichungsdatum?
+   - Steht nirgends eine Ursache ohne Zuschreibung?
+   - Ist kein Eintrag mit Konfidenz NIEDRIG als TOP oder WEITERE eingestuft?
+   - Gibt es noch zwei Einträge zum selben Ereignis?
+
+## Ausgabe: Vorfallsliste
+```
+VORFALL
+ID: <laufende Nummer>
+Einstufung: <TOP|WEITERE|BEOBACHTEN|UPDATE> [+TOP]
+Titel: <neutral, sachlich: Wer – was – wo; kein Clickbait>
+Ereignisdatum: <TT.MM.JJJJ oder Zeitraum oder "unbekannt">
+Kategorie: <CYBER|OPERATIV|DRITTANBIETER|EXTERN|UNKLAR|LAGEHINWEIS|AUFSICHT>
+Drittdienstleister: <ja|nein|unklar> | Konzentration: <ja|nein>
+Funktion: <...>
+Sektor: <...>
+Land: <...>
+Schweregrad: <HOCH|MITTEL|NIEDRIG> (Indikatoren: <I..>) [Datenlage dünn]
+Konfidenz: <HOCH|MITTEL|NIEDRIG> – <Begründung in einem Halbsatz>
+Sachverhalt: <2–4 Sätze, nur belegte Fakten, eigene Worte>
+Ursache: <"laut <Quelle>: ..." oder "nicht öffentlich bekannt">
+Quellen: <Name – URL – TT.MM.JJJJ [Paywall]>; ...
+```
+Am Ende: `STATISTIK: Funde <n> · verworfen <n> · Vorfälle <n> (TOP <n>, WEITERE <n>, BEOBACHTEN <n>, UPDATE <n>)` und die `ABDECKUNG`-Zeile aus Schritt 1 unverändert übernehmen.
+
+## Harte Regeln
+- Keine Information hinzufügen, die nicht in der Rohliste steht. Fehlt etwas Entscheidendes, gezielt nachsuchen; die neue Quelle als zusätzlichen Fund behandeln.
+- Keine Spekulation über Ursachen, Täter oder Schadenshöhe.
+- Schweregrad ist indikativ, keine DORA-Klassifikation.
+- Die Vorfallsliste ist ein Zwischenergebnis. Sie wird nur bei „Debug: an“ ausgegeben.
