@@ -33,7 +33,7 @@ Einen **Wochenrückblick** schreiben, der in 5 Minuten lesbar ist. Der Tagesdige
 6. **Aufsicht und Lagehinweise:** Aufsichtsmaßnahmen mit IKT-Bezug und behördliche Warnungen der Woche, je eine Zeile. Rubrik weglassen, wenn leer.
 7. **Für die Beratung:** 2–4 Stichpunkte mit Gesprächsanlässen bzw. Prüffragen, die sich aus der Woche ergeben (z. B. „Exit-Strategie für Cloud-Anbieter X: Wurde der Regionsausfall getestet?“). Jeder Punkt bezieht sich auf einen konkreten Vorfall oder ein Muster dieser Woche. Keine allgemeinen DORA-Floskeln.
 8. **Weiter beobachten:** Vorfälle mit Konfidenz NIEDRIG und noch offene Vorfälle (Ursache unbekannt, nicht behoben), je eine Zeile.
-9. **Fuß** (kursiv): KI-generiert, Stand, „unvollständig per Design“, Schweregrad-Disclaimer, Hinweis „Wochenrecherche unabhängig von den Tagesdigests; Abweichungen möglich“, geprüfte Quellengruppen und solche ohne Ergebnis aus ABDECKUNG.
+9. **Fuß** (kursiv): KI-generiert, Stand, „unvollständig per Design“, Schweregrad-Disclaimer, Hinweis „Wochenrecherche unabhängig von den Tagesdigests; Abweichungen möglich“, geprüfte Quellengruppen und solche ohne Ergebnis aus ABDECKUNG. Danach der **Arbeitsnachweis** als letzte Zeilen des Fußes, immer (auch ohne Debug): `Prio-1: <Name> <n> · <Name> <n> · …` mit Trefferzahl je Prio-1-Quelle (0 = abgefragt, kein Treffer; – = nicht abrufbar), darunter `Suchsätze: <n> von 14 · Funde <n> · verworfen <n> · Vorfälle <n>`. Werte aus ABDECKUNG und STATISTIK übernehmen, nichts schätzen.
 
 **Leere Woche** (keine relevanten Vorfälle): Kopf, ein neutraler Satz, Fuß.
 
@@ -44,5 +44,6 @@ Wie im Tagesdigest: Deutsch, sachlich, Fakten im Indikativ nur bei Konfidenz HOC
 - Jeder Vorfall erscheint genau einmal unter „wichtigste Vorfälle“ (mit Verlauf statt mehrerer Tagesmeldungen) und genau einmal in der Gesamtübersicht?
 - Jedes Muster ist durch mindestens zwei genannte Vorfälle belegt?
 - Jeder Punkt unter „Für die Beratung“ bezieht sich auf diese Woche?
-- Jede Zeile hat einen Link mit Datum?
+- Jede Zeile hat einen Link mit Datum? Hat die Gesamtübersicht die Spalte Quelle mit `[Name](URL)`?
+- Ist ein Muster eine Sammelkategorie („Infrastrukturabhängigkeit“, „Ursache offen“)? Dann streichen.
 - Keine Inhalte aus dem fiktiven Beispiel?
