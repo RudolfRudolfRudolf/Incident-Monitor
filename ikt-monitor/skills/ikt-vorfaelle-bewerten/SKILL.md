@@ -24,11 +24,13 @@ Aus der Rohliste eine **bereinigte Vorfallsliste** machen: ein Eintrag pro reale
    - Kategorie **nur** aus Quellenangaben. Nennt keine Quelle eine Ursache, lautet die Kategorie UNKLAR.
 5. **Schweregrad** nach Teil C mit den Indikatoren I1–I7. Erfüllte Indikatoren als Begründung notieren (z. B. „I1, I3, I6“). Bei dünner Datenlage die niedrigere Stufe wählen.
 6. **Konfidenz** nach Teil D. Agenturmeldungen, die mehrfach abgedruckt wurden, zählen als eine Quelle. Begründung in einem Halbsatz („bestätigt durch Unternehmen“, „nur Störungsmelder“).
-7. **Einstufen** nach Teil E.
+7. **Einstufen** nach Teil E. BEOBACHTEN **nur** bei Konfidenz NIEDRIG. Unklare FS-Wirkung bei hoher oder mittlerer Konfidenz → WEITERE mit Vermerk „FS-Wirkung nicht belegt“. Lieferketten-Vorfälle (Teil A, A2) nicht wegen fehlender belegter Institutsauswirkung abwerten.
 8. **Plausibilitätsprüfung** vor der Übergabe:
    - Hat jeder Eintrag mindestens eine URL und ein Veröffentlichungsdatum?
    - Steht nirgends eine Ursache ohne Zuschreibung?
    - Ist kein Eintrag mit Konfidenz NIEDRIG als TOP oder WEITERE eingestuft?
+   - Steht kein Eintrag mit Konfidenz HOCH oder MITTEL unter BEOBACHTEN?
+   - Ist das Feld Zuverlässigkeit die Quelleneigenschaft (nicht die Bestätigungslage)?
    - Gibt es noch zwei Einträge zum selben Ereignis?
 
 ## Ausgabe: Vorfallsliste
@@ -55,4 +57,4 @@ Am Ende: `STATISTIK: Funde <n> · verworfen <n> · Vorfälle <n> (TOP <n>, WEITE
 - Keine Information hinzufügen, die nicht in der Rohliste steht. Fehlt etwas Entscheidendes, gezielt nachsuchen; die neue Quelle als zusätzlichen Fund behandeln.
 - Keine Spekulation über Ursachen, Täter oder Schadenshöhe.
 - Schweregrad ist indikativ, keine DORA-Klassifikation.
-- Die Vorfallsliste ist ein Zwischenergebnis. Sie wird nur bei „Debug: an“ ausgegeben.
+- Die Vorfallsliste ist ein Zwischenergebnis. Sie wird nur bei „Debug: an“ ausgegeben, dann vollständig im VORFALL-Blockformat, nicht als Tabelle.

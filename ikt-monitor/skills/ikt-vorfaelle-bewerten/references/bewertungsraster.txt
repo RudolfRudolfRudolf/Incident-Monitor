@@ -20,6 +20,10 @@ A2 Finanzsektor-Bezug, mindestens einer:
      Zahlungsdienstleister, Rechenzentrums- und Netzbetreiber), UND die Quelle nennt Auswirkungen auf Finanzdienste
      ODER es handelt sich um einen großflächigen Ausfall eines Konzentrationsdienstleisters
      (dann aufnehmen, Konzentrationsflag setzen, FS-Wirkung als "nicht belegt" kennzeichnen)
+   - LIEFERKETTE: bestätigter Cyberangriff (unbefugter Zugriff) oder mehrstündiger Ausfall bei einem IKT-Dienstleister,
+     der EU-Finanzunternehmen bedient – auch ohne belegte Auswirkung bei einem Institut.
+     FS-spezifische Dienstleister (Kernbank-, Banken-, Versicherungs-, Zahlungssoftware und -dienste) immer;
+     allgemeine Cloud-/Hosting-Anbieter, wenn sie in DE/EU verbreitet sind. Vermerk "FS-Wirkung nicht belegt".
    - behördliche Warnung zu einer aktiv ausgenutzten Schwachstelle oder Kampagne, die ausdrücklich den Finanzsektor
      adressiert (Kategorie Lagehinweis)
    - Aufsichtsmaßnahme oder Sanktion, die mit IKT-Mängeln oder einem IKT-Vorfall begründet wird
@@ -93,6 +97,7 @@ HOCH    I1 erfüllt UND mindestens einer von I2, I3, I4, I5, I6
         oder: erfolgreicher Cyberangriff mit bestätigtem unbefugtem Zugriff auf Systeme eines EU-Finanzunternehmens
         oder: Ausfall einer Finanzmarktinfrastruktur
 MITTEL  Finanzdienst beeinträchtigt, aber begrenzte Reichweite oder Dauer
+        oder: Lieferketten-Vorfall (bestätigter Angriff/Ausfall bei Dienstleister ohne belegte FS-Wirkung)
         oder: Datenabfluss ohne Bestätigung sensibler Daten
         oder: großflächiger Ausfall eines Konzentrationsdienstleisters ohne belegte FS-Wirkung
         oder: Aufsichtsmaßnahme mit IKT-Bezug; Lagehinweis einer Behörde mit FS-Fokus
@@ -123,7 +128,9 @@ TEIL E – EINSTUFUNG IM DIGEST
 TOP          Konfidenz ≥ MITTEL UND (Schweregrad HOCH
              ODER Schweregrad MITTEL mit DE-Bezug oder Konzentrationsflag)
 WEITERE      alle übrigen relevanten Vorfälle mit Konfidenz ≥ MITTEL, Lagehinweise, Aufsichtsmaßnahmen
-BEOBACHTEN   alle Meldungen mit Konfidenz NIEDRIG (unabhängig vom Schweregrad)
+BEOBACHTEN   alle Meldungen mit Konfidenz NIEDRIG (unabhängig vom Schweregrad) – und NUR diese.
+             Fehlender Nachweis der FS-Wirkung oder des EU-Bezugs ist KEIN Grund für BEOBACHTEN:
+             entweder WEITERE mit Vermerk oder nach Teil A verwerfen.
 UPDATE       Ereignis vor dem Zeitfenster, aber neue wesentliche Information im Zeitfenster
              (Ursache bestätigt, Ausweitung, Behebung, Aufsichtsreaktion, Konfidenzänderung).
              Ein UPDATE kann zusätzlich TOP sein, wenn es die TOP-Kriterien erfüllt.
@@ -144,5 +151,11 @@ F4 Stromausfall mit Wirkung auf Kartenzahlung und Geldautomaten (z. B. Iberische
 F5 Krypto-Börse außerhalb der EU gehackt → nur aufnehmen bei EU-Lizenz/EU-Kunden in relevantem Umfang
 F6 US-Tochter eines EU-Versicherers mit Datenabfluss → WEITERE mit Konzernbezug
 F7 Einzelhändler mit eigener Bank-Tochter von Ransomware getroffen → nur bei belegter Wirkung auf die Bank-Tochter
+F9 Cyberangriff auf deutschen Cloud-/Hosting-Anbieter mit mehrtägigem Ausfall (z. B. IONOS Public Cloud, 12/2026),
+   FS-Wirkung nicht belegt → DRITTANBIETER (Cyber), MITTEL, Konfidenz nach Quellenlage, WEITERE (TOP bei DE-Bezug
+   und breiter Nutzung), Vermerk "FS-Wirkung nicht belegt". NICHT BEOBACHTEN.
+F10 Sicherheitsvorfall bei Kernbanksoftware-Anbieter (z. B. Zugriff auf Code-/Softwareablage), Kundensysteme laut
+   Anbieter nicht betroffen → LIEFERKETTE, DRITTANBIETER (Cyber), MITTEL, mindestens WEITERE; TOP, wenn der Anbieter
+   EU-Institute in relevanter Zahl bedient. So what? zu Lieferkettenrisiko und Integrität von Software-Updates.
 F8 Leak-Tracker-Eintrag zu deutscher Bank, keine Bestätigung → BEOBACHTEN, "Behauptung der Gruppe <Name>",
    kein Link auf die Leak-Seite

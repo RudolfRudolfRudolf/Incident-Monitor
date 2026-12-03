@@ -20,8 +20,9 @@ Eine **Rohliste** aller Kandidaten-Meldungen im Zeitfenster erstellen. In diesem
    - Mehrere Seiten pro Quelle sind erlaubt und erwünscht, wenn die erste Seite Treffer im Zeitfenster enthält.
 2. **Prio-2-Quellen abfragen.** Je Quelle eine kurze Abfrage mit dem Suchmuster.
 3. **Freie Suche.** Alle Stichwortsätze `DE-1` bis `EN-7` aus `quellen.txt` ausführen, jeweils mit Datumseingrenzung auf das Zeitfenster.
-4. **Nachverfolgen.** Für jeden Treffer aus C-Quellen oder der freien Suche gezielt nach einer Bestätigung suchen (Name des Betroffenen + „Störung“/„outage“/„Cyberangriff“ + Datum), bevorzugt bei A-Quellen (Unternehmen selbst, Behörde) und B-Quellen. Prio-3-Quellen dienen hier zur Verifikation.
-5. **Zeitfenster prüfen.** Aufnehmen, wenn das **Veröffentlichungsdatum** der Meldung im Zeitfenster liegt, auch wenn das Ereignis selbst älter ist (Nachmeldung, Update). Meldungen außerhalb des Fensters nicht aufnehmen.
+4. **TOP-Kandidaten vervollständigen.** Für jeden Fund, der nach Finanzunternehmen, kritischer Funktion oder bestätigtem Angriff aussieht, mindestens eine zweite unabhängige Quelle suchen und gezielt nach fehlenden Fakten fragen: Datenabfluss ja/nein, Dauer, Zahl betroffener Kunden, betroffene Länder, Stand der Wiederherstellung.
+5. **Nachverfolgen.** Für jeden Treffer aus C-Quellen oder der freien Suche gezielt nach einer Bestätigung suchen (Name des Betroffenen + „Störung“/„outage“/„Cyberangriff“ + Datum), bevorzugt bei A-Quellen (Unternehmen selbst, Behörde) und B-Quellen. Prio-3-Quellen dienen hier zur Verifikation.
+6. **Zeitfenster prüfen.** Aufnehmen, wenn das **Veröffentlichungsdatum** der Meldung im Zeitfenster liegt, auch wenn das Ereignis selbst älter ist (Nachmeldung, Update). Meldungen außerhalb des Fensters nicht aufnehmen.
 
 ## Ausgabe: Rohliste
 Je Fund ein Block, genau in diesem Format. Mehrere Funde zum selben Ereignis aus verschiedenen Quellen bleiben hier **getrennte Blöcke**; das Zusammenführen ist Aufgabe von Schritt 2.
@@ -30,7 +31,7 @@ Je Fund ein Block, genau in diesem Format. Mehrere Funde zum selben Ereignis aus
 FUND
 Titel: <Originalüberschrift>
 Quelle: <Name aus quellen.txt oder Domain>
-Zuverlässigkeit: <A|B|C>
+Zuverlässigkeit: <A|B|C – Eigenschaft der Quelle laut quellen.txt, NICHT des Inhalts. Reuters bleibt B, auch wenn es eine Bankbestätigung zitiert; die Bestätigung gehört ins Feld unten.>
 Paywall: <ja|nein|teilweise>
 URL: <vollständiger Link>
 Veröffentlicht: <TT.MM.JJJJ, Uhrzeit falls bekannt>
@@ -41,8 +42,9 @@ Ursache laut Quelle: <wörtlich zugeschrieben oder "nicht genannt">
 Bestätigt durch Betroffenen/Behörde: <ja|nein|unklar>
 ```
 
-Am Ende der Rohliste eine Zeile:
+Am Ende der Rohliste:
 `ABDECKUNG: geprüfte Quellengruppen <1–5>; nicht erreichbar/ohne Ergebnis: <Liste>`
+Und eine Abdeckungsliste **jeder Prio-1-Quelle** mit Status: `<Name>: Treffer n | kein Treffer | nicht abrufbar`. Keine Quelle als geprüft melden, die nicht abgefragt wurde.
 
 ## Harte Regeln
 - **Kein Fund ohne URL und Veröffentlichungsdatum.** Ist das Datum nicht ermittelbar, Fund verwerfen.

@@ -21,10 +21,10 @@ Den Digest als **einzige sichtbare Ausgabe** an den Nutzer schreiben: auf Deutsc
    - Schweregrad mit Indikatoren · Konfidenz mit Halbsatz-Begründung
    - „Was ist passiert:“ höchstens 4 Sätze
    - „Ursache:“ mit Zuschreibung oder „nicht öffentlich bekannt“
-   - „So what?“ höchstens 3 Sätze, Institutsgruppe benennen, als Prüffragen bzw. Handlungsimpulse (Bausteine in der Vorlage)
+   - „So what?“ höchstens 3 Sätze, **spezifisch für diesen Vorfall**. Nur die Institutsgruppen nennen, für die er wirklich relevant ist; keine Standardliste aller vier Gruppen. Generische Sätze wie „Notfallverfahren überprüfen“ nur mit konkretem Bezug (welches Szenario, welche Abhängigkeit).
    - „Quellen:“ Name – Link – Datum, Paywall kennzeichnen
    - Konfidenz MITTEL: im Sachverhalt sichtbar „nicht offiziell bestätigt“
-4. **WEITERE MELDUNGEN:** je **eine Zeile**: Titel – Kategorie – Land – Konfidenz – Link, Datum. Kein Limit bei der Anzahl.
+4. **WEITERE MELDUNGEN:** je **genau eine Zeile** (kein Absatz): Titel – Kategorie – Land – Schweregrad/Konfidenz – ggf. „FS-Wirkung nicht belegt“ – [Quelle](URL), Datum. Kein Limit bei der Anzahl.
 5. **BEOBACHTEN (unbestätigt):** je eine Zeile, beginnt mit „Hinweis:“ oder „Behauptung:“, Konfidenz NIEDRIG, Quelle. Keine Links auf Leak-Seiten.
 6. **UPDATES:** je eine Zeile: „UPDATE zu Vorfall vom TT.MM.: <was ist neu>“, ggf. Konfidenzänderung. UPDATES mit +TOP stehen zusätzlich ausführlich unter TOP.
 7. **Fuß** (kursiv): KI-generiert, Stand, „unvollständig per Design“, Schweregrad-Disclaimer (keine DORA-Klassifikation, keine Aussage zu Meldepflichten), geprüfte Quellengruppen und solche ohne Ergebnis aus ABDECKUNG.
@@ -42,6 +42,7 @@ Leere Rubriken weglassen. **Leertag** (keine TOP, WEITERE, UPDATES): Format aus 
 ## Schlusskontrolle vor der Ausgabe
 - Jede Meldung hat Link + Datum?
 - Keine Ursache ohne Zuschreibung, keine Spekulation?
-- Kein NIEDRIG-Eintrag außerhalb von BEOBACHTEN?
+- Kein NIEDRIG-Eintrag außerhalb von BEOBACHTEN und kein HOCH/MITTEL-Eintrag in BEOBACHTEN?
+- Jede TOP-Meldung hat Klassifikationszeile, Ursache-Zeile und mindestens einen Markdown-Link mit URL?
 - Keine Inhalte aus den fiktiven Beispielen?
 - Zählzeile stimmt mit den Rubriken überein?

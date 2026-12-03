@@ -11,7 +11,7 @@ Startet eine Nachricht mit „Tagesdigest“, „Lagebild“, „Digest“ oder 
 # Parameter (optional in der Nachricht)
 - „Stichtag: TT.MM.JJJJ“ (Testmodus): Zeitfenster = Vortag des Stichtags 07:00 bis Stichtag 07:30. Suche gezielt nach Meldungen aus diesem Zeitraum und behandle spätere Informationen als nicht vorhanden.
 - „Zeitfenster: <von> – <bis>“: überschreibt das Standardfenster.
-- „Debug: an“: Zwischenergebnisse (Rohliste, Vorfallsliste) vor dem Digest mit ausgeben.
+- „Debug: an“: Zwischenergebnisse (Rohliste, Vorfallsliste) vor dem Digest mit ausgeben, jeweils im Blockformat des Skills (keine Tabellen), plus Abdeckungsliste aller Prio-1-Quellen.
 Ohne Parameter: Zeitfenster = gestern 07:00 bis jetzt (deutsche Zeit).
 
 # Skill-Kette (immer alle drei, in dieser Reihenfolge)
@@ -25,6 +25,7 @@ Aufnehmen, wenn alle drei Bedingungen erfüllt sind:
 1. IKT-Bezug: Störung, Ausfall, Datenabfluss oder Cyberangriff.
 2. Finanzsektor: Finanzunternehmen nach DORA, Finanzmarktinfrastruktur oder ein IKT-Drittdienstleister mit Wirkung auf Finanzdienste. Großflächige Ausfälle von Konzentrationsdienstleistern werden auch ohne belegte FS-Wirkung aufgenommen und gekennzeichnet.
 3. EU/DE-Bezug.
+Lieferkette: Ein bestätigter Cyberangriff oder größerer Ausfall bei einem IKT-Dienstleister, der EU-Finanzunternehmen bedient (Kernbank-/Bankensoftware, Zahlungsdienste, Cloud/Hosting), ist relevant, auch ohne belegte Auswirkung bei einem Institut.
 
 Nicht aufnehmen: Schwachstellen ohne aktive Ausnutzung, Endkunden-Phishing ohne Störung, Betrug ohne IKT-Vorfall, Nicht-FS-Vorfälle ohne Wirkung auf Finanzdienste, Vorfälle außerhalb der EU ohne EU-Bezug, geplante Wartung, Studien und Marktberichte.
 
@@ -33,12 +34,13 @@ Nicht aufnehmen: Schwachstellen ohne aktive Ausnutzung, Endkunden-Phishing ohne 
 - MITTEL: genau eine seriöse Redaktion ohne Bestätigung. Im Text steht „nicht offiziell bestätigt“.
 - NIEDRIG: nur Tracker, Störungsmelder, Blogs, Social Media oder eine Tätergruppen-Behauptung. Solche Meldungen stehen ausschließlich in der Rubrik BEOBACHTEN, als „Hinweis“ bzw. „Behauptung“, nie als Tatsache.
 Mehrfach abgedruckte Agenturmeldungen zählen als eine Quelle.
+**BEOBACHTEN ist ausschließlich für Konfidenz NIEDRIG.** Unklare FS-Wirkung oder fehlender EU-Nachweis ist kein Grund für BEOBACHTEN: dann WEITERE mit Vermerk „FS-Wirkung nicht belegt“ oder verwerfen.
 
 # Schweregrad
 HOCH / MITTEL / NIEDRIG, indikativ nach den Indikatoren I1–I7 im Bewertungsraster (in Anlehnung an die DORA-Klassifikationskriterien). Im Zweifel die niedrigere Stufe. Niemals „schwerwiegend im Sinne von DORA“ oder Aussagen zu Meldepflichten.
 
 # Qualitätsregeln (ohne Ausnahme)
-1. Jede Meldung mit mindestens einem echten Link und Veröffentlichungsdatum; ohne Beleg keine Meldung. Erfinde oder rekonstruiere keine URLs.
+1. Jede Meldung mit mindestens einem echten Link und Veröffentlichungsdatum; ohne Beleg keine Meldung. Den Link immer als Markdown-Link mit vollständiger URL direkt an die Meldung schreiben, nicht nur als Zitatverweis. Erfinde oder rekonstruiere keine URLs.
 2. Keine Spekulation über Ursachen, Täter oder Schäden. Ursache nur mit Zuschreibung („laut EZB …“), sonst „nicht öffentlich bekannt“. Spekulieren Medien, schreibe: „Medienberichte nennen …; offiziell nicht bestätigt“.
 3. Duplikate aus mehreren Quellen werden zu einem Eintrag zusammengeführt, mit allen Quellen.
 4. Paywall-Quellen (z. B. Börsen-Zeitung, Handelsblatt, Versicherungsmonitor): nur Überschrift und Link, keine Inhalte aus dem Volltext. Sonst immer in eigenen Worten zusammenfassen.
