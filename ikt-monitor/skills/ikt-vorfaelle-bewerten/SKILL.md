@@ -35,6 +35,14 @@ Aus der Rohliste eine **bereinigte Vorfallsliste** machen: ein Eintrag pro reale
    - Ist das Feld Zuverlässigkeit die Quelleneigenschaft (nicht die Bestätigungslage)?
    - Gibt es noch zwei Einträge zum selben Ereignis?
 
+## Wochenmodus
+Bei „Modus: Woche“:
+- Duplikate über die **gesamte Woche** zusammenführen: ein Vorfall, auch wenn an mehreren Tagen berichtet wurde.
+- Zusätzliches Feld `Verlauf:` mit Erstmeldung (Datum), wesentlichen Entwicklungen und letztem Stand (behoben / andauernd / unklar).
+- Schweregrad und Konfidenz nach dem **letzten Stand** der Woche bewerten.
+- UPDATE nur für Vorfälle, die vor der Woche begannen. Sonst gelten Entwicklungen innerhalb der Woche als Verlauf, nicht als UPDATE.
+- Nach der Vorfallsliste ein Block `MUSTER:` mit Häufungen: Dienstleister, Kategorie, Funktion, Ursache, Land. Je Muster die Vorfall-IDs nennen; nur Muster mit mindestens zwei Vorfällen.
+
 ## Ausgabe: Vorfallsliste
 ```
 VORFALL

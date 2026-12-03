@@ -25,6 +25,13 @@ Eine **Rohliste** aller Kandidaten-Meldungen im Zeitfenster erstellen. In diesem
 6. **Nachverfolgen.** Für jeden Treffer aus C-Quellen oder der freien Suche gezielt nach einer Bestätigung suchen (Name des Betroffenen + „Störung“/„outage“/„Cyberangriff“ + Datum), bevorzugt bei A-Quellen (Unternehmen selbst, Behörde) und B-Quellen. Prio-3-Quellen dienen hier zur Verifikation.
 7. **Zeitfenster prüfen.** Aufnehmen, wenn das **Veröffentlichungsdatum** der Meldung im Zeitfenster liegt, auch wenn das Ereignis selbst älter ist (Nachmeldung, Update). Meldungen außerhalb des Fensters nicht aufnehmen.
 
+## Wochenmodus
+Bei „Modus: Woche“ (Zeitfenster 7 Tage):
+- Je Prio-1- und Prio-2-Quelle mit dem gesamten Wochenzeitraum suchen (z. B. „30. November bis 6. Dezember 2026“). Bei vielen Treffern zusätzlich tageweise suchen.
+- Freie Suche wie im Tagesmodus, mit Wochenzeitraum.
+- Für Vorfälle, die über mehrere Tage laufen, gezielt den **letzten Stand** suchen (behoben, Ursache, Umfang).
+- Reine C-Signale (Störungsmelder, Spiegel-Seiten) nur aufnehmen, wenn sie an mindestens zwei Tagen oder zu einem bereits gefundenen Vorfall auftreten.
+
 ## Ausgabe: Rohliste
 Je Fund ein Block, genau in diesem Format. Mehrere Funde zum selben Ereignis aus verschiedenen Quellen bleiben hier **getrennte Blöcke**; das Zusammenführen ist Aufgabe von Schritt 2.
 

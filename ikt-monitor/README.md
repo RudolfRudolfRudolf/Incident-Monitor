@@ -1,15 +1,16 @@
 # IKT-Lagebild Finanzsektor – Einrichtung in Microsoft 365 Copilot (Agent Builder)
 
-Täglicher Digest zu IKT-Vorfällen bei Finanzdienstleistern (DE/EU) und relevanten IKT-Drittdienstleistern. Er wird als Chat-Antwort ausgegeben und über einen geplanten Prompt jeden Morgen um 07:30 Uhr erzeugt, auf Wunsch mit E-Mail-Benachrichtigung.
+Täglicher Digest (geplant) und Wochendigest (auf Abruf) zu IKT-Vorfällen bei Finanzdienstleistern (DE/EU) und relevanten IKT-Drittdienstleistern. Er wird als Chat-Antwort ausgegeben und über einen geplanten Prompt jeden Morgen um 07:30 Uhr erzeugt, auf Wunsch mit E-Mail-Benachrichtigung.
 
 ## Inhalt
 
 | Datei | Zweck |
 |---|---|
-| `instructions.md` | Agent-Instruktionen: Orchestrierung der Skill-Kette und harte Regeln (ca. 5.200 von 8.000 Zeichen) |
+| `instructions.md` | Agent-Instruktionen: Orchestrierung der Skill-Kette und harte Regeln (ca. 7.050 von 8.000 Zeichen) |
 | `skills/ikt-quellen-abrufen/` | **Skill 1:** Abruf aus kuratierten Quellen + freie Suche → Rohliste. Referenz: `quellen.txt` |
 | `skills/ikt-vorfaelle-bewerten/` | **Skill 2:** Filter, Dedup, Klassifikation, Schweregrad, Konfidenz → Vorfallsliste. Referenz: `bewertungsraster.txt` |
-| `skills/ikt-digest-erstellen/` | **Skill 3:** Digest im festen Format. Referenz: `digest-vorlage.txt` |
+| `skills/ikt-digest-erstellen/` | **Skill 3 (Tag):** Tagesdigest im festen Format. Referenz: `digest-vorlage.txt` |
+| `skills/ikt-wochendigest-erstellen/` | **Skill 3 (Woche):** Wochendigest mit Verlauf, Mustern, Gesamtübersicht, Gesprächsanlässen. Referenz: `wochen-vorlage.txt` |
 | `dist/*.zip` | Upload-fertige Skill-Pakete |
 | `pack_skills.py` | Baut die ZIPs nach Änderungen neu |
 | `tests/testfaelle.md` | 12 Testfälle + Live-Phase |
@@ -45,7 +46,8 @@ Die Wissensdateien liegen **in den Skills** (`references/`) und nicht als separa
    - `dist/ikt-quellen-abrufen.zip`
    - `dist/ikt-vorfaelle-bewerten.zip`
    - `dist/ikt-digest-erstellen.zip`
-2. Prüfen, dass alle drei mit Namen und Beschreibung erscheinen.
+   - `dist/ikt-wochendigest-erstellen.zip`
+2. Prüfen, dass alle vier mit Namen und Beschreibung erscheinen.
 3. Lehnt der Upload ein Paket ab, mit `SKILL.md` direkt im ZIP-Wurzelverzeichnis versuchen (ohne Unterordner). Dazu den Skill-Ordner öffnen, Inhalt markieren und als ZIP komprimieren.
 
 ## Schritt 4 – Starter-Prompts (optional, erleichtert Tests)
@@ -53,6 +55,8 @@ Die Wissensdateien liegen **in den Skills** (`references/`) und nicht als separa
 - `Tagesdigest`
 - `Tagesdigest Debug: an`
 - `Tagesdigest Stichtag: 28.02.2025 Debug: an`
+- `Wochendigest`
+- `Wochendigest KW 49`
 
 Danach **Create** bzw. **Update** wählen.
 
@@ -77,6 +81,16 @@ Zeigt der Planungsdialog eine Höchstzahl an Läufen oder ein Enddatum, Erinneru
 ## Schritt 7 – Teilen
 
 - Agent über **Share** für Kollegen freigeben. Jeder kann sich einen eigenen geplanten Prompt anlegen (Schritt 6).
+
+## Wochendigest (auf Abruf)
+
+| Prompt | Zeitraum |
+|---|---|
+| `Wochendigest` | letzte 7 Tage bis jetzt |
+| `Wochendigest KW 49` | Kalenderwoche 49 (Mo–So) |
+| `Wochendigest Zeitfenster: 30.11.2026 – 03.12.2026` | frei wählbar |
+
+Der Wochendigest recherchiert neu über den gesamten Zeitraum. Er liest die Tagesdigests **nicht**, weil der Agent kein Gedächtnis hat. Abweichungen zu den Tagesdigests sind daher möglich. Meist ist der Wochendigest vollständiger, weil Meldungen inzwischen indexiert sind. Wer ihn regelmäßig will, legt einen zweiten geplanten Prompt an, z. B. montags 08:00 mit `Wochendigest` (Zeitraum dann Mo–Mo).
 
 ## Pflege
 

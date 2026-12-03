@@ -1,6 +1,6 @@
 ---
 name: ikt-digest-erstellen
-description: Schritt 3 des IKT-Lagebilds Finanzsektor. Erstellt aus der bewerteten Vorfallsliste (ikt-vorfaelle-bewerten) den täglichen Digest für zeb-Berater im festen Format mit Kurzlage, TOP-Meldungen inkl. "So what?" für Sparkassen, Genossenschaftsbanken, Förderbanken und Versicherer, weiteren Meldungen, Beobachtungen, Updates und Disclaimer. Verwenden als letzten Schritt eines Tagesdigests zu IKT-Vorfällen.
+description: Schritt 3 des IKT-Lagebilds Finanzsektor im Tagesmodus (für Wochendigests stattdessen ikt-wochendigest-erstellen). Erstellt aus der bewerteten Vorfallsliste (ikt-vorfaelle-bewerten) den täglichen Digest für zeb-Berater im festen Format mit Kurzlage, TOP-Meldungen inkl. "So what?" für Sparkassen, Genossenschaftsbanken, Förderbanken und Versicherer, weiteren Meldungen, Beobachtungen, Updates und Disclaimer. Verwenden als letzten Schritt eines Tagesdigests zu IKT-Vorfällen.
 ---
 
 # Skill: Digest erstellen (Schritt 3 von 3)

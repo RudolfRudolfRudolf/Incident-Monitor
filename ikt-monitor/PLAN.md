@@ -7,7 +7,7 @@ Stand: 03.12.2026 · Status: **v1 gebaut, Pilot**
 | Thema | Entscheidung |
 |---|---|
 | Plattform | Microsoft 365 Copilot **Agent Builder** |
-| Auslöser | Geplanter Prompt, täglich 07:30, E-Mail-Benachrichtigung |
+| Auslöser | Tagesdigest: geplanter Prompt täglich 07:30 mit E-Mail · Wochendigest: auf Abruf („Wochendigest“, „KW nn“) |
 | Ausgabe | Chat-Antwort, kein Teams-Post |
 | Zielgruppe | intern, zeb-Berater |
 | Umfang | kein Mengenlimit; TOP ausführlich, alles andere einzeilig; leere Tage neutral ausgewiesen |
@@ -28,8 +28,9 @@ Geplanter Prompt "Tagesdigest" (07:30)
   ├─[Skill 2] ikt-vorfaelle-bewerten   → VORFALLSLISTE (references/bewertungsraster.txt)
   │     Relevanz → Dedup → UPDATE erkennen → Klassifikation → Schweregrad (I1–I7) → Konfidenz → Einstufung
   │
-  └─[Skill 3] ikt-digest-erstellen     → DIGEST        (references/digest-vorlage.txt)
-        Kopf · Kurzlage · TOP (inkl. So what?) · WEITERE · BEOBACHTEN · UPDATES · Fuß
+  └─[Skill 3] Tag:   ikt-digest-erstellen       → TAGESDIGEST  (references/digest-vorlage.txt)
+              Woche: ikt-wochendigest-erstellen  → WOCHENDIGEST (references/wochen-vorlage.txt)
+        Woche: Verlauf je Vorfall · Muster und Trends · Gesamtübersicht · Für die Beratung · Weiter beobachten
 ```
 
 Zwischenergebnisse haben feste Blockformate (`FUND`, `VORFALL`), damit die Übergabe zwischen den Skills stabil ist. Mit `Debug: an` werden sie sichtbar.

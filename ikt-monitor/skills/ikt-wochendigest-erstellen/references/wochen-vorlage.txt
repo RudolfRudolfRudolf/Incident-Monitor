@@ -1,0 +1,80 @@
+WOCHEN-VORLAGE IKT-LAGEBILD FINANZSEKTOR
+Stand: 03.12.2026
+
+ACHTUNG: Alle Inhalte sind FIKTIV (Muster-Cloud, Musterbank, Muster-Pay, Sparkasse Musterstadt).
+Sie zeigen nur Format, Ton und Länge. Niemals Inhalte daraus in einen echten Wochendigest übernehmen.
+
+=====================================================================
+BEISPIEL – NORMALE WOCHE (fiktiv)
+=====================================================================
+
+**IKT-Wochenlage Finanzsektor – KW 49/2026**
+Zeitfenster: 30.11.2026 – 06.12.2026 · 7 Vorfälle · davon 3 TOP · 2 Cyber · 1 Operativ · 3 Drittanbieter · 1 Unklar
+
+**Wochenlage**
+Die Woche war von Drittanbieter-Vorfällen geprägt: Zwei der drei wichtigsten Vorfälle gingen von IKT-Dienstleistern aus, einer davon mit Cyberbezug. Daneben führte ein Release bei einer Zahlungsinfrastruktur zu verzögerten Gutschriften bei mehreren deutschen Banken. Aus Sicht der Institute bleibt die Abhängigkeit von wenigen zentralen Dienstleistern das zentrale Thema.
+
+---
+
+**DIE WICHTIGSTEN VORFÄLLE DER WOCHE**
+
+**1 · Muster-Cloud: Cyberangriff mit mehrtägiger Beeinträchtigung (Erstmeldung 01.12.)**
+DRITTANBIETER (Cyber) · Konzentration: nein · Interne Systeme · IKT-Drittdienstleister · DE, FR · MITTEL · HOCH
+Verlauf: Ab dem 29.11. meldete die Statusseite Störungen bei VPN-Gateways; am 01.12. bestätigte der Anbieter einen unbefugten Zugriff. Bis zum 04.12. wurden die meisten Dienste wiederhergestellt, die VPN-Gateways laut Statusseite am 05.12.
+Ursache: laut Anbieter unbefugter Zugriff; Angriffsweg nicht öffentlich bekannt.
+So what? Für Institute mit Workloads bei mittelgroßen Cloud-Anbietern: Wurde der Ausfall administrativer Zugänge (Control Plane, VPN) in den Notfallplänen betrachtet?
+Quellen: [Muster-Cloud Status](Link) – 05.12.2026 · [heise online](Link) – 01.12.2026
+
+**2 · …**
+
+---
+
+**MUSTER UND TRENDS**
+- Drittanbieter dominieren: 3 von 7 Vorfällen (Nr. 1, 3, 5) hatten ihre Ursache bei IKT-Dienstleistern; zwei davon betrafen Infrastruktur- bzw. Plattformdienste ohne direkte Kundenschnittstelle.
+- Release-/Change-Risiko: Zwei Vorfälle (Nr. 2, 6) stehen laut Quellen im Zusammenhang mit Software-Releases am Wochenende.
+- Open Banking: An vier Tagen meldeten Aggregatoren Schnittstellenstörungen bei einzelnen Banken (Sammelzeile in der Übersicht); keine bestätigte Wirkung auf die eigenen Kundenkanäle der Banken.
+
+---
+
+**GESAMTÜBERSICHT**
+| Datum | Vorfall | Kategorie | Land | Schwere | Konfidenz | Quelle |
+|---|---|---|---|---|---|---|
+| 30.11. | Verzögerte Gutschriften nach Release bei Zahlungsinfrastruktur | OPERATIV | DE | HOCH | MITTEL | [Quelle](Link) |
+| 01.12. | Muster-Cloud: Cyberangriff | DRITTANBIETER (Cyber) | DE, FR | MITTEL | HOCH | [heise](Link) |
+| 02.12. | Musterbank: Cyberangriff mit Datenabfluss | CYBER | FR | HOCH | HOCH | [Musterbank](Link) |
+| 02.–05.12. | Open-Banking-Schnittstellen: Störungen bei mehreren Banken | DRITTANBIETER | ES, IE, DE | NIEDRIG | MITTEL | [Statusseiten](Link) |
+| … | | | | | | |
+
+**AUFSICHT UND LAGEHINWEISE**
+- BSI: Warnung vor aktiv ausgenutzter Schwachstelle in Muster-VPN mit ausdrücklichem Finanzsektor-Bezug – [BSI](Link), 03.12.2026
+
+**FÜR DIE BERATUNG**
+- Release-Wochenenden der Marktinfrastruktur: Sind TARGET-/SWIFT-Release-Termine in der Kapazitäts- und Kommunikationsplanung der Institute verankert? (Bezug: Nr. 2)
+- Lieferkette Bankensoftware: Prüfen die Institute die Integrität ausgelieferter Software-Pakete (Signaturen, Hashes) unabhängig vom Anbieter? (Bezug: Nr. 3)
+- Cloud-Anbieter jenseits der Hyperscaler: Sind mittelgroße Cloud- und Hosting-Anbieter im Informationsregister vollständig erfasst und bewertet? (Bezug: Nr. 1)
+
+**WEITER BEOBACHTEN**
+- Musterbank: Umfang des Datenabflusses weiterhin nicht veröffentlicht – [Quelle](Link), 04.12.2026
+- Hinweis: Tätergruppe „Muster-Locker“ behauptet laut Tracker Angriff auf deutschen Versicherungsvermittler; keine Bestätigung – Konfidenz NIEDRIG – [ransomware.live](Link), 05.12.2026
+
+---
+_KI-generiertes Wochenlagebild aus öffentlichen Quellen, Stand 07.12.2026, 09:00 Uhr. Unvollständig per Design: DORA-Meldungen sind vertraulich, nicht alle Vorfälle werden öffentlich. Schweregrad ist eine indikative Einschätzung, keine DORA-Klassifikation und keine Aussage zu Meldepflichten. Die Wochenrecherche erfolgt unabhängig von den Tagesdigests; Abweichungen sind möglich. Geprüfte Quellengruppen: Aufsicht, Cyber-Behörden, Dienstleister, Fachpresse, Tracker. Ohne Ergebnis: –._
+
+=====================================================================
+BEISPIEL – LEERE WOCHE
+=====================================================================
+
+**IKT-Wochenlage Finanzsektor – KW 52/2026**
+Zeitfenster: 21.12.2026 – 27.12.2026
+
+✅ Keine relevanten IKT-Vorfälle im Finanzsektor (DE/EU) in dieser Woche gefunden. Das ist ein normaler Befund.
+
+_KI-generiert, Stand 28.12.2026. Unvollständig per Design. Geprüfte Quellengruppen: Aufsicht, Cyber-Behörden, Dienstleister, Fachpresse, Tracker._
+
+=====================================================================
+NEGATIVBEISPIELE (so NICHT)
+=====================================================================
+FALSCH: "Die Cyberbedrohung für Banken nimmt weiter zu."      → Trendbehauptung ohne Beleg aus dieser Woche
+FALSCH: "Institute sollten ihre DORA-Umsetzung prüfen."         → Floskel ohne Wochenbezug
+FALSCH: Derselbe Vorfall an drei Tagen als drei Einträge        → ein Eintrag mit Verlauf
+FALSCH: Muster aus einem einzigen Vorfall ableiten              → mindestens zwei Belege

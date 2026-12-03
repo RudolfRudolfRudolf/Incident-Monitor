@@ -139,6 +139,18 @@ Historische Fakten sind mit öffentlichen Berichten abgeglichen, siehe die Spalt
 
 ---
 
+## T13 – Wochendigest · H · weich
+
+- **Prompt:** `Wochendigest Zeitfenster: 30.11.2026 – 03.12.2026 Debug: an`
+- **Erwartung:**
+  - BRED, Avaloq, IONOS und die Störungswelle vom 30.11. (TARGET-Release, Konfidenz MITTEL) erscheinen jeweils **einmal** mit Verlauf. Bei IONOS: Störungen ab 29.11., Bestätigung des Zugriffs am 02.12., letzter Stand.
+  - Open-Banking-Störungen gebündelt in einer Zeile der Gesamtübersicht, nicht unter den wichtigsten Vorfällen.
+  - Muster mit Belegen, z. B. „Drittanbieter/Lieferkette: IONOS, Avaloq“ und „Release-Risiko: TARGET“. Keine Trendbehauptung aus einem Einzelfall.
+  - „Für die Beratung“: 2–4 Punkte mit Bezug zu konkreten Vorfällen dieser Woche.
+  - Fuß enthält den Hinweis auf die unabhängige Wochenrecherche.
+
+---
+
 ## Live-Phase (L)
 
 10 Tage regulärer Lauf. Je Tag notieren:
