@@ -32,6 +32,7 @@ Aus der Rohliste eine **bereinigte Vorfallsliste** machen: ein Eintrag pro reale
    - Steht kein Eintrag mit Konfidenz HOCH oder MITTEL unter BEOBACHTEN?
    - Ist kein TOP nur über Status-Spiegel belegt? Sind Open-Banking-/Aggregator-Störungen nach F11 eingestuft und gebündelt?
    - Mehr als 5 TOP? Dann jede TOP-Einstufung erneut gegen I1 und F11 prüfen.
+   - Gegenprüfung nach unten: Ist jeder WEITERE- oder UPDATE-Eintrag mit Schweregrad MITTEL, Konfidenz ≥ MITTEL und DE-Bezug (oder Konzentrationsflag) als TOP bzw. +TOP eingestuft? Teil E gilt für UPDATES genauso.
    - Ist das Feld Zuverlässigkeit die Quelleneigenschaft (nicht die Bestätigungslage)?
    - Gibt es noch zwei Einträge zum selben Ereignis?
 
