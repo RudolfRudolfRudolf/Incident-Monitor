@@ -107,6 +107,7 @@ MITTEL  Finanzdienst beeinträchtigt, aber begrenzte Reichweite oder Dauer
         oder: großflächiger Ausfall eines Konzentrationsdienstleisters ohne belegte FS-Wirkung
         oder: Aufsichtsmaßnahme mit IKT-Bezug; Lagehinweis einer Behörde mit FS-Fokus
 NIEDRIG einzelnes Institut, Teilfunktion, kurz (< 2 Stunden), lokal; kein Datenabfluss
+        Einzelnes regionales Institut (eine Sparkasse/Volksbank) mit Störung ohne belegte Dauer > 2 h → NIEDRIG, nicht MITTEL.
 Datenlage dünn: im Zweifel die niedrigere Stufe wählen und "Datenlage dünn" vermerken.
 
 =====================================================================
@@ -150,8 +151,8 @@ UPDATE       über den Vorfall wurde bereits VOR dem Zeitfenster öffentlich ber
              neue wesentliche Information. Liegt nur das Ereignis vor dem Fenster, die erste Meldung aber darin,
              ist es KEIN Update, sondern ein neuer Vorfall.
              (Ursache bestätigt, Ausweitung, Behebung, Aufsichtsreaktion, Konfidenzänderung).
-             Ein UPDATE kann zusätzlich TOP sein, wenn es die TOP-Kriterien erfüllt. Dann steht es NUR unter TOP
-             (Titel beginnt mit "UPDATE:"), nicht zusätzlich in der Rubrik UPDATES.
+             UPDATES stehen immer in der Rubrik UPDATES, nie unter TOP (der Vorfall war bereits Thema).
+             Ausnahme: Das Update hebt den Schweregrad auf HOCH (z. B. Datenabfluss neu bestätigt) → TOP mit "UPDATE:" im Titel.
 
 =====================================================================
 TEIL F – GRENZFÄLLE (Referenz)
