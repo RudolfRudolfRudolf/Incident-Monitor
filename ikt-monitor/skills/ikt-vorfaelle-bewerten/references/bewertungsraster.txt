@@ -133,11 +133,14 @@ Regeln:
 =====================================================================
 TEIL E – EINSTUFUNG IM DIGEST
 =====================================================================
+DE-Bezug (für TOP):  Betroffenes Finanzunternehmen mit Sitz oder Niederlassung in DE, oder IKT-Dienstleister mit
+             belegten Finanzkunden in DE (z. B. FI, Atruvia, IONOS). "Hat auch Kunden aus Deutschland" allein reicht NICHT.
+
 TOP          Konfidenz ≥ MITTEL UND (Schweregrad HOCH
              ODER Schweregrad MITTEL mit DE-Bezug oder Konzentrationsflag)
              UND mindestens eine Primärquelle (A) oder Redaktion (B) als Beleg – ein Vorfall, der nur über
              Status-Spiegel (isdown, statusstack u. ä.) belegt ist, ist NIE TOP, höchstens WEITERE.
-             Plausibilität: TOP ist die Ausnahme (typisch 0–4 pro Tag). Bei mehr als 5 TOP jede TOP-Einstufung
+             Plausibilität: TOP ist die Ausnahme (typisch 0–4 pro Tag, 3–6 pro Woche). Bei mehr als 5 TOP jede TOP-Einstufung
              erneut gegen I1 und F11 prüfen.
 WEITERE      alle übrigen relevanten Vorfälle mit Konfidenz ≥ MITTEL, Lagehinweise, Aufsichtsmaßnahmen
 BEOBACHTEN   alle Meldungen mit Konfidenz NIEDRIG (unabhängig vom Schweregrad) – und NUR diese.

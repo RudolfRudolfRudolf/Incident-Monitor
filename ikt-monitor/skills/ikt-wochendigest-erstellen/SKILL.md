@@ -13,7 +13,7 @@ Einen **Wochenrückblick** schreiben, der in 5 Minuten lesbar ist. Der Tagesdige
 - Format und Ton: `references/wochen-vorlage.txt`. Die Beispielinhalte sind fiktiv und dürfen nie übernommen werden.
 
 ## Aufbau (verbindlich, in dieser Reihenfolge)
-1. **Kopf:** `IKT-Wochenlage Finanzsektor – KW <nn>/<JJJJ>`, darunter das Zeitfenster und eine Zählzeile (`n Vorfälle · davon n TOP · n Cyber · n Operativ · n Drittanbieter · n Extern/Unklar`).
+1. **Kopf:** `IKT-Wochenlage Finanzsektor – KW <nn>/<JJJJ>`, aber nur, wenn das Zeitfenster genau eine Kalenderwoche (Mo–So) ist. Sonst `IKT-Wochenlage Finanzsektor – <TT.MM.> bis <TT.MM.JJJJ>`. Darunter das Zeitfenster und eine Zählzeile (`n Vorfälle · davon n TOP · n Cyber · n Operativ · n Drittanbieter · n Extern/Unklar`).
 2. **Wochenlage:** 3–5 Sätze. Was prägt die Woche? Gibt es ein dominierendes Muster? Keine neuen Fakten, nur Verdichtung.
 3. **Die wichtigsten Vorfälle der Woche:** alle Vorfälle mit Einstufung TOP, sortiert nach Schweregrad, dann Konfidenz, dann DE vor EU. Je Vorfall:
    - Titelzeile (fett, nummeriert) mit Datum der Erstmeldung
@@ -27,8 +27,8 @@ Einen **Wochenrückblick** schreiben, der in 5 Minuten lesbar ist. Der Tagesdige
    - Häufung einer Kategorie oder Funktion (z. B. drei Zahlungsverkehrsstörungen)
    - wiederkehrende Ursachen (Release/Change, Drittanbieter, Angriffstyp)
    - geografische Häufung
-   Jeder Stichpunkt nennt die zugehörigen Vorfallsnummern bzw. -namen. Keine Trendbehauptung aus einem einzelnen Vorfall. Gibt es kein belegbares Muster: „Kein übergreifendes Muster erkennbar.“
-5. **Gesamtübersicht:** Tabelle **aller** relevanten Vorfälle der Woche (TOP und WEITERE), chronologisch:
+   Jeder Stichpunkt nennt die zugehörigen Vorfallsnummern bzw. -namen. Keine Trendbehauptung aus einem einzelnen Vorfall. Höchstens 4 Muster, jedes **spezifisch**: gemeinsamer Dienstleistertyp, gemeinsame Ursache oder gemeinsame Funktion. Keine Sammelkategorien, die fast alle Vorfälle umfassen (z. B. „digitale Schnittstellen betroffen“, „Informationslage offen“). Gibt es kein belegbares Muster: „Kein übergreifendes Muster erkennbar.“
+5. **Gesamtübersicht:** Tabelle **aller** relevanten Vorfälle der Woche (TOP und WEITERE), streng chronologisch nach Ereignisbeginn:
    `| Datum | Vorfall | Kategorie | Land | Schwere | Konfidenz | Quelle |`, Quelle als `[Name](URL)`. Open-Banking-Sammelmeldungen als eine Zeile.
 6. **Aufsicht und Lagehinweise:** Aufsichtsmaßnahmen mit IKT-Bezug und behördliche Warnungen der Woche, je eine Zeile. Rubrik weglassen, wenn leer.
 7. **Für die Beratung:** 2–4 Stichpunkte mit Gesprächsanlässen bzw. Prüffragen, die sich aus der Woche ergeben (z. B. „Exit-Strategie für Cloud-Anbieter X: Wurde der Regionsausfall getestet?“). Jeder Punkt bezieht sich auf einen konkreten Vorfall oder ein Muster dieser Woche. Keine allgemeinen DORA-Floskeln.
