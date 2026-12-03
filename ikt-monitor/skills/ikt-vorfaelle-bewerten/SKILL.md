@@ -19,7 +19,7 @@ Aus der Rohliste eine **bereinigte Vorfallsliste** machen: ein Eintrag pro reale
    - Ein Eintrag, alle Quellen gelistet, sortiert A vor B vor C, innerhalb gleicher Stufe die früheste zuerst.
    - Viele Institute, eine gemeinsame Ursache (z. B. Ausfall eines Kernbankdienstleisters oder Hyperscalers): **ein** Vorfall mit dem Dienstleister im Titel und der Liste der betroffenen Institute.
    - Widersprechen sich Quellen, beide Angaben mit Zuschreibung nennen und die Konfidenz senken (Teil D).
-3. **UPDATE erkennen.** Liegt das Ereignisdatum vor dem Zeitfenster und enthält der Fund neue wesentliche Information, Einstufung UPDATE, mit Ereignisdatum im Titel („UPDATE zu Vorfall vom TT.MM.“).
+3. **UPDATE erkennen.** UPDATE nur, wenn über den Vorfall nachweislich schon **vor** dem Zeitfenster berichtet wurde (frühere Quelle gefunden oder Quelle verweist auf frühere Berichte) und der Fund neue wesentliche Information enthält. Wird ein älteres Ereignis im Zeitfenster erstmals öffentlich, ist es ein neuer Vorfall.
 4. **Klassifizieren** nach Teil B: Kategorie, Drittdienstleister + Konzentrationsflag, Funktion(en), Sektor, Land.
    - Kategorie **nur** aus Quellenangaben. Nennt keine Quelle eine Ursache, lautet die Kategorie UNKLAR.
 5. **Schweregrad** nach Teil C mit den Indikatoren I1–I7. Erfüllte Indikatoren als Begründung notieren (z. B. „I1, I3, I6“). Bei dünner Datenlage die niedrigere Stufe wählen.

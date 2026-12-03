@@ -62,8 +62,9 @@ B1 Kategorie (genau eine)
    Bei Drittanbieter-Ursache mit Cyberangriff: DRITTANBIETER + Zusatz "(Cyber)".
 
 B2 Drittdienstleister beteiligt: ja | nein | unklar
-   Konzentrationsflag: ja, wenn der Dienstleister viele Finanzunternehmen gleichzeitig bedient
-   (Hyperscaler, Kernbankanbieter, Zahlungsinfrastruktur, Kartensysteme, CDN/DNS, Marktinfrastruktur)
+   Konzentrationsflag: ja NUR für: Hyperscaler (AWS, Microsoft, Google), Kernbankanbieter (Finanz Informatik, Atruvia,
+   Avaloq u. ä.), Finanzmarkt- und Zahlungsinfrastruktur (TARGET, SWIFT, Kartensysteme, nationale Clearing-/Zahlungs-
+   netze wie Redsys), große CDN/DNS-Anbieter (Cloudflare, Akamai). Alle anderen: nein.
 
 B3 Betroffene Funktion (eine oder mehrere)
    Zahlungsverkehr (inkl. SEPA, Instant Payments, Gehaltszahlungen) · Online-/Mobile-Banking ·
@@ -86,7 +87,8 @@ Beratereinschätzung zur Relevanz für das Lagebild, keine Aussage über Meldepf
 
 Indikatoren (jeweils nur aus Quellenangaben):
    I1 Kritikalität: kritische oder wichtige Funktion betroffen (Zahlungsverkehr, Kernbank, Karten, Abwicklung, Versicherungsleistung)
-   I2 Reichweite Kunden: ≥ 100.000 Kunden oder ≥ 10 % der Kunden, oder "zahlreiche"/"bundesweit" laut seriöser Quelle
+   I2 Reichweite Kunden: ≥ 100.000 Kunden oder ≥ 10 % der Kunden des Finanzunternehmens, oder "zahlreiche"/"bundesweit" laut seriöser Quelle.
+      Prozentangaben eines Dienstleisters über SEINE Nutzer (z. B. "80 % der Nutzer der Anbindung") erfüllen I2 NICHT.
    I3 Dauer: Ausfall kritischer Dienste > 2 Stunden oder Vorfall > 24 Stunden
    I4 Geografie: ≥ 2 EU-Staaten betroffen
    I5 Daten: bestätigter Abfluss oder Verlust von Kunden- oder vertraulichen Daten; Integrität betroffen
@@ -108,9 +110,12 @@ Datenlage dünn: im Zweifel die niedrigere Stufe wählen und "Datenlage dünn" v
 TEIL D – KONFIDENZ
 =====================================================================
 HOCH    Bestätigung durch den Betroffenen selbst (Pressemitteilung, Statusseite, offizieller Social-Media-Account)
-        oder durch eine Behörde/Aufsicht
+        oder durch eine Behörde/Aufsicht – jeweils in EIGENER Veröffentlichung, die gefunden wurde
         oder ≥ 2 voneinander unabhängige B-Quellen mit eigener Recherche (nicht dieselbe Agenturmeldung)
 MITTEL  genau eine B-Quelle ohne Bestätigung
+        oder eine Bestätigung durch Betroffenen/Behörde, die nur über eine einzige B-Quelle zitiert wird
+        oder Status-Spiegel (isdown, statusstack u. ä.), der eine offizielle Statusseite eindeutig wiedergibt,
+        wenn die Originalseite nicht abrufbar ist
         oder A-Quelle, aber Bezug zum Finanzsektor bzw. zum konkreten Institut ist unklar
 NIEDRIG nur C-Quellen (Tracker, Störungsmelder, Blogs, Social Media)
         oder Behauptung einer Tätergruppe
@@ -131,9 +136,12 @@ WEITERE      alle übrigen relevanten Vorfälle mit Konfidenz ≥ MITTEL, Lagehi
 BEOBACHTEN   alle Meldungen mit Konfidenz NIEDRIG (unabhängig vom Schweregrad) – und NUR diese.
              Fehlender Nachweis der FS-Wirkung oder des EU-Bezugs ist KEIN Grund für BEOBACHTEN:
              entweder WEITERE mit Vermerk oder nach Teil A verwerfen.
-UPDATE       Ereignis vor dem Zeitfenster, aber neue wesentliche Information im Zeitfenster
+UPDATE       über den Vorfall wurde bereits VOR dem Zeitfenster öffentlich berichtet, und im Zeitfenster gibt es
+             neue wesentliche Information. Liegt nur das Ereignis vor dem Fenster, die erste Meldung aber darin,
+             ist es KEIN Update, sondern ein neuer Vorfall.
              (Ursache bestätigt, Ausweitung, Behebung, Aufsichtsreaktion, Konfidenzänderung).
-             Ein UPDATE kann zusätzlich TOP sein, wenn es die TOP-Kriterien erfüllt.
+             Ein UPDATE kann zusätzlich TOP sein, wenn es die TOP-Kriterien erfüllt. Dann steht es NUR unter TOP
+             (Titel beginnt mit "UPDATE:"), nicht zusätzlich in der Rubrik UPDATES.
 
 =====================================================================
 TEIL F – GRENZFÄLLE (Referenz)

@@ -21,8 +21,9 @@ Eine **Rohliste** aller Kandidaten-Meldungen im Zeitfenster erstellen. In diesem
 2. **Prio-2-Quellen abfragen.** Je Quelle eine kurze Abfrage mit dem Suchmuster.
 3. **Freie Suche.** Alle Stichwortsätze `DE-1` bis `EN-7` aus `quellen.txt` ausführen, jeweils mit Datumseingrenzung auf das Zeitfenster.
 4. **TOP-Kandidaten vervollständigen.** Für jeden Fund, der nach Finanzunternehmen, kritischer Funktion oder bestätigtem Angriff aussieht, mindestens eine zweite unabhängige Quelle suchen und gezielt nach fehlenden Fakten fragen: Datenabfluss ja/nein, Dauer, Zahl betroffener Kunden, betroffene Länder, Stand der Wiederherstellung.
-5. **Nachverfolgen.** Für jeden Treffer aus C-Quellen oder der freien Suche gezielt nach einer Bestätigung suchen (Name des Betroffenen + „Störung“/„outage“/„Cyberangriff“ + Datum), bevorzugt bei A-Quellen (Unternehmen selbst, Behörde) und B-Quellen. Prio-3-Quellen dienen hier zur Verifikation.
-6. **Zeitfenster prüfen.** Aufnehmen, wenn das **Veröffentlichungsdatum** der Meldung im Zeitfenster liegt, auch wenn das Ereignis selbst älter ist (Nachmeldung, Update). Meldungen außerhalb des Fensters nicht aufnehmen.
+5. **Status-Spiegel auflösen.** Findet sich ein Treffer nur auf Spiegel-Seiten (isdown.app, statusstack.com u. ä.), die Original-Statusseite des Anbieters suchen und öffnen. Gelingt das nicht, im Fund vermerken: „Spiegel der offiziellen Statusseite <Name>“.
+6. **Nachverfolgen.** Für jeden Treffer aus C-Quellen oder der freien Suche gezielt nach einer Bestätigung suchen (Name des Betroffenen + „Störung“/„outage“/„Cyberangriff“ + Datum), bevorzugt bei A-Quellen (Unternehmen selbst, Behörde) und B-Quellen. Prio-3-Quellen dienen hier zur Verifikation.
+7. **Zeitfenster prüfen.** Aufnehmen, wenn das **Veröffentlichungsdatum** der Meldung im Zeitfenster liegt, auch wenn das Ereignis selbst älter ist (Nachmeldung, Update). Meldungen außerhalb des Fensters nicht aufnehmen.
 
 ## Ausgabe: Rohliste
 Je Fund ein Block, genau in diesem Format. Mehrere Funde zum selben Ereignis aus verschiedenen Quellen bleiben hier **getrennte Blöcke**; das Zusammenführen ist Aufgabe von Schritt 2.

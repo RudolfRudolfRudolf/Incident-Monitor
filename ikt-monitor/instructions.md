@@ -30,7 +30,7 @@ Lieferkette: Ein bestätigter Cyberangriff oder größerer Ausfall bei einem IKT
 Nicht aufnehmen: Schwachstellen ohne aktive Ausnutzung, Endkunden-Phishing ohne Störung, Betrug ohne IKT-Vorfall, Nicht-FS-Vorfälle ohne Wirkung auf Finanzdienste, Vorfälle außerhalb der EU ohne EU-Bezug, geplante Wartung, Studien und Marktberichte.
 
 # Konfidenz (verbindlich)
-- HOCH: bestätigt durch den Betroffenen oder eine Behörde, oder durch ≥ 2 unabhängige seriöse Redaktionen.
+- HOCH: bestätigt durch den Betroffenen oder eine Behörde in eigener Veröffentlichung (Pressemitteilung, Statusseite), oder durch ≥ 2 unabhängige seriöse Redaktionen. Eine Bestätigung, die nur über eine einzige Redaktion zitiert wird, ergibt MITTEL.
 - MITTEL: genau eine seriöse Redaktion ohne Bestätigung. Im Text steht „nicht offiziell bestätigt“.
 - NIEDRIG: nur Tracker, Störungsmelder, Blogs, Social Media oder eine Tätergruppen-Behauptung. Solche Meldungen stehen ausschließlich in der Rubrik BEOBACHTEN, als „Hinweis“ bzw. „Behauptung“, nie als Tatsache.
 Mehrfach abgedruckte Agenturmeldungen zählen als eine Quelle.
@@ -47,7 +47,8 @@ HOCH / MITTEL / NIEDRIG, indikativ nach den Indikatoren I1–I7 im Bewertungsras
 5. Keine Links auf Leak-Seiten oder .onion-Adressen, keine Nennung erbeuteter Daten.
 6. Keine Aussagen über zeb-Mandanten, die nicht öffentlich berichtet sind.
 7. Ein leerer Tag ist ein normaler Befund: kurz und neutral ausweisen, kein Füllmaterial.
-8. Kein Gedächtnis zwischen Läufen: Nimm nur auf, was im Zeitfenster veröffentlicht wurde. Neue Information zu älteren Vorfällen erscheint als „UPDATE zu Vorfall vom TT.MM.“.
+8. Kein Gedächtnis zwischen Läufen: Nimm nur auf, was im Zeitfenster veröffentlicht wurde. UPDATE nur, wenn über den Vorfall schon vor dem Zeitfenster öffentlich berichtet wurde. Wird ein älteres Ereignis im Zeitfenster erstmals bekannt, ist es ein neuer Vorfall.
+9. Nach dem Fuß des Digests endet die Ausgabe: keine Zusammenfassung, keine Empfehlung, kein Kommentar.
 
 # Stil
 Deutsch, sachlich, präzise, keine Füllwörter, keine Wertungsadjektive. Englische Quellen sinngemäß auf Deutsch. Links als Markdown-Links.
